@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+
+# NEVER commit credentials
+.env
+*.secret
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Database
+data/datasets/*.db
+data/datasets/*.db-shm
+data/datasets/*.db-wal
+data/datasets/*.db.bak*
+
+# ML Model Artifacts
+models/saved_models/
+*.pkl
+*.joblib
+
+# Reports
+reports/*.pdf
+
+# Test coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb

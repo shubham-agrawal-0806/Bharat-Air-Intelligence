@@ -1,0 +1,307 @@
+{
+  "generated_at": "2026-12-17 17:32:02 UTC",
+  "root_cause_findings": {
+    "persistence_bug_in_training_pipeline": "models/training_pipeline.py baseline_persistence(y_train, test_len) returned a constant np.full(test_len, y_train[-1]) instead of y(t) predicting y(t+h), inflating persistence MAE to 38.134 (1h), 79.853 (6h), 41.669 (24h). True persistence y_hat(t+h)=y(t) is evaluated here.",
+    "high_station_r2_explanation": "Hourly PM2.5/PM10 exhibits strong 1h autocorrelation (lag_1h / current value_avg), so single-station 1h R2 >= 0.90 reflects strong short-term persistence rather than long-range skill."
+  },
+  "exposed_horizons_beating_baseline": {
+    "pm2.5": [
+      6,
+      24
+    ],
+    "pm10": [
+      6,
+      24
+    ]
+  },
+  "comparisons": [
+    {
+      "pollutant": "pm2.5",
+      "horizon_hours": 1,
+      "train_samples": 473328,
+      "test_samples": 101428,
+      "unseen_samples": 186137,
+      "test_set_metrics": {
+        "true_persistence": {
+          "mae": 6.519,
+          "rmse": 14.908,
+          "r2": 0.9047,
+          "mape": 15.55
+        },
+        "random_forest": {
+          "mae": 9.287,
+          "rmse": 19.184,
+          "r2": 0.8423,
+          "mape": 24.48
+        },
+        "hist_gradient_boosting": {
+          "mae": 9.144,
+          "rmse": 18.749,
+          "r2": 0.8493,
+          "mape": 24.64
+        }
+      },
+      "unseen_stations_metrics": {
+        "true_persistence": {
+          "mae": 7.161,
+          "rmse": 15.749,
+          "r2": 0.8182,
+          "mape": 16.82
+        },
+        "random_forest": {
+          "mae": 9.739,
+          "rmse": 18.88,
+          "r2": 0.7388,
+          "mape": 24.61
+        },
+        "hist_gradient_boosting": {
+          "mae": 10.147,
+          "rmse": 19.299,
+          "r2": 0.727,
+          "mape": 25.6
+        }
+      },
+      "beats_true_persistence_on_test": false
+    },
+    {
+      "pollutant": "pm2.5",
+      "horizon_hours": 6,
+      "train_samples": 473202,
+      "test_samples": 101401,
+      "unseen_samples": 186092,
+      "test_set_metrics": {
+        "true_persistence": {
+          "mae": 18.455,
+          "rmse": 37.336,
+          "r2": 0.4023,
+          "mape": 43.1
+        },
+        "random_forest": {
+          "mae": 14.595,
+          "rmse": 28.33,
+          "r2": 0.6559,
+          "mape": 40.19
+        },
+        "hist_gradient_boosting": {
+          "mae": 14.196,
+          "rmse": 27.35,
+          "r2": 0.6793,
+          "mape": 39.83
+        }
+      },
+      "unseen_stations_metrics": {
+        "true_persistence": {
+          "mae": 18.235,
+          "rmse": 33.345,
+          "r2": 0.1852,
+          "mape": 42.56
+        },
+        "random_forest": {
+          "mae": 14.44,
+          "rmse": 25.628,
+          "r2": 0.5187,
+          "mape": 38.35
+        },
+        "hist_gradient_boosting": {
+          "mae": 14.312,
+          "rmse": 25.343,
+          "r2": 0.5294,
+          "mape": 37.46
+        }
+      },
+      "beats_true_persistence_on_test": true
+    },
+    {
+      "pollutant": "pm2.5",
+      "horizon_hours": 24,
+      "train_samples": 472749,
+      "test_samples": 101304,
+      "unseen_samples": 185930,
+      "test_set_metrics": {
+        "true_persistence": {
+          "mae": 17.102,
+          "rmse": 33.45,
+          "r2": 0.5205,
+          "mape": 44.89
+        },
+        "random_forest": {
+          "mae": 16.751,
+          "rmse": 31.396,
+          "r2": 0.5776,
+          "mape": 48.64
+        },
+        "hist_gradient_boosting": {
+          "mae": 16.819,
+          "rmse": 31.386,
+          "r2": 0.5778,
+          "mape": 49.21
+        }
+      },
+      "unseen_stations_metrics": {
+        "true_persistence": {
+          "mae": 15.982,
+          "rmse": 30.63,
+          "r2": 0.3127,
+          "mape": 40.27
+        },
+        "random_forest": {
+          "mae": 14.844,
+          "rmse": 25.85,
+          "r2": 0.5105,
+          "mape": 40.78
+        },
+        "hist_gradient_boosting": {
+          "mae": 14.662,
+          "rmse": 25.561,
+          "r2": 0.5214,
+          "mape": 39.93
+        }
+      },
+      "beats_true_persistence_on_test": true
+    },
+    {
+      "pollutant": "pm10",
+      "horizon_hours": 1,
+      "train_samples": 429173,
+      "test_samples": 91966,
+      "unseen_samples": 187211,
+      "test_set_metrics": {
+        "true_persistence": {
+          "mae": 13.379,
+          "rmse": 28.114,
+          "r2": 0.8879,
+          "mape": 13.74
+        },
+        "random_forest": {
+          "mae": 18.88,
+          "rmse": 35.566,
+          "r2": 0.8206,
+          "mape": 21.65
+        },
+        "hist_gradient_boosting": {
+          "mae": 18.396,
+          "rmse": 34.596,
+          "r2": 0.8303,
+          "mape": 21.52
+        }
+      },
+      "unseen_stations_metrics": {
+        "true_persistence": {
+          "mae": 14.556,
+          "rmse": 30.692,
+          "r2": 0.8125,
+          "mape": 14.43
+        },
+        "random_forest": {
+          "mae": 19.857,
+          "rmse": 35.927,
+          "r2": 0.743,
+          "mape": 20.8
+        },
+        "hist_gradient_boosting": {
+          "mae": 21.035,
+          "rmse": 37.066,
+          "r2": 0.7265,
+          "mape": 22.05
+        }
+      },
+      "beats_true_persistence_on_test": false
+    },
+    {
+      "pollutant": "pm10",
+      "horizon_hours": 6,
+      "train_samples": 429061,
+      "test_samples": 91942,
+      "unseen_samples": 187166,
+      "test_set_metrics": {
+        "true_persistence": {
+          "mae": 37.187,
+          "rmse": 66.627,
+          "r2": 0.3705,
+          "mape": 39.7
+        },
+        "random_forest": {
+          "mae": 28.615,
+          "rmse": 49.514,
+          "r2": 0.6524,
+          "mape": 36.4
+        },
+        "hist_gradient_boosting": {
+          "mae": 27.527,
+          "rmse": 47.829,
+          "r2": 0.6756,
+          "mape": 34.9
+        }
+      },
+      "unseen_stations_metrics": {
+        "true_persistence": {
+          "mae": 38.894,
+          "rmse": 64.673,
+          "r2": 0.1675,
+          "mape": 38.14
+        },
+        "random_forest": {
+          "mae": 28.998,
+          "rmse": 47.074,
+          "r2": 0.5589,
+          "mape": 32.46
+        },
+        "hist_gradient_boosting": {
+          "mae": 29.634,
+          "rmse": 47.612,
+          "r2": 0.5488,
+          "mape": 32.67
+        }
+      },
+      "beats_true_persistence_on_test": true
+    },
+    {
+      "pollutant": "pm10",
+      "horizon_hours": 24,
+      "train_samples": 428658,
+      "test_samples": 91856,
+      "unseen_samples": 187004,
+      "test_set_metrics": {
+        "true_persistence": {
+          "mae": 33.28,
+          "rmse": 59.598,
+          "r2": 0.4965,
+          "mape": 39.99
+        },
+        "random_forest": {
+          "mae": 33.638,
+          "rmse": 55.665,
+          "r2": 0.5607,
+          "mape": 48.0
+        },
+        "hist_gradient_boosting": {
+          "mae": 31.929,
+          "rmse": 54.104,
+          "r2": 0.585,
+          "mape": 43.19
+        }
+      },
+      "unseen_stations_metrics": {
+        "true_persistence": {
+          "mae": 32.678,
+          "rmse": 55.741,
+          "r2": 0.3819,
+          "mape": 36.05
+        },
+        "random_forest": {
+          "mae": 31.127,
+          "rmse": 49.22,
+          "r2": 0.518,
+          "mape": 36.97
+        },
+        "hist_gradient_boosting": {
+          "mae": 31.202,
+          "rmse": 49.492,
+          "r2": 0.5127,
+          "mape": 36.08
+        }
+      },
+      "beats_true_persistence_on_test": true
+    }
+  ]
+}

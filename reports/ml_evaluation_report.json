@@ -1,0 +1,986 @@
+{
+  "generated_at": "2026-12-17 14:19:06 UTC",
+  "dataset": {
+    "total_hourly_rows": 1662723,
+    "cities": 20,
+    "stations": 45,
+    "date_from": "2024-06-01 00:30:00",
+    "date_to": "2026-12-17 22:30:00"
+  },
+  "global_models": [
+    {
+      "pollutant": "pm2.5",
+      "horizon_hours": 1,
+      "status": "trained",
+      "best_model": "gradient_boosting",
+      "training_records": 603624,
+      "test_records": 129349,
+      "best_metrics": {
+        "mae": 9.058,
+        "rmse": 18.827,
+        "r2": 0.8332,
+        "mape": 24.42
+      },
+      "all_metrics": {
+        "random_forest": {
+          "mae": 9.171,
+          "rmse": 19.137,
+          "r2": 0.8276,
+          "mape": 24.18
+        },
+        "gradient_boosting": {
+          "mae": 9.058,
+          "rmse": 18.827,
+          "r2": 0.8332,
+          "mape": 24.42
+        }
+      },
+      "baseline_metrics": {
+        "persistence": {
+          "mae": 38.134,
+          "rmse": 50.016,
+          "r2": -0.1774,
+          "mape": 166.91
+        },
+        "mean": {
+          "mae": 30.789,
+          "rmse": 46.314,
+          "r2": -0.0095,
+          "mape": 120.4
+        }
+      },
+      "per_city_metrics_count": 20,
+      "per_station_metrics_count": 42,
+      "per_city_sample": {
+        "Agra": {
+          "mae": 10.516,
+          "rmse": 20.108,
+          "r2": 0.6846,
+          "mape": 32.47
+        },
+        "Ahmedabad": {
+          "mae": 6.776,
+          "rmse": 13.465,
+          "r2": 0.7821,
+          "mape": 14.44
+        },
+        "Amritsar": {
+          "mae": 4.423,
+          "rmse": 7.363,
+          "r2": 0.8641,
+          "mape": 7.94
+        },
+        "Asansol": {
+          "mae": 5.786,
+          "rmse": 8.184,
+          "r2": 0.8896,
+          "mape": 19.33
+        },
+        "Bengaluru": {
+          "mae": 3.727,
+          "rmse": 6.623,
+          "r2": 0.7834,
+          "mape": 13.9
+        },
+        "Bhiwadi": {
+          "mae": 14.94,
+          "rmse": 25.222,
+          "r2": 0.7854,
+          "mape": 21.65
+        },
+        "Bhopal": {
+          "mae": 9.215,
+          "rmse": 21.814,
+          "r2": 0.7353,
+          "mape": 20.03
+        },
+        "Bhubaneswar": {
+          "mae": 7.136,
+          "rmse": 17.592,
+          "r2": 0.7282,
+          "mape": 34.1
+        },
+        "Bulandshahr": {
+          "mae": 11.769,
+          "rmse": 19.199,
+          "r2": 0.8147,
+          "mape": 34.83
+        },
+        "Chandigarh": {
+          "mae": 5.671,
+          "rmse": 13.37,
+          "r2": 0.7089,
+          "mape": 26.37
+        }
+      }
+    },
+    {
+      "pollutant": "pm2.5",
+      "horizon_hours": 6,
+      "status": "trained",
+      "best_model": "gradient_boosting",
+      "training_records": 603467,
+      "test_records": 129315,
+      "best_metrics": {
+        "mae": 13.899,
+        "rmse": 27.217,
+        "r2": 0.6514,
+        "mape": 38.99
+      },
+      "all_metrics": {
+        "random_forest": {
+          "mae": 14.148,
+          "rmse": 27.958,
+          "r2": 0.6322,
+          "mape": 38.85
+        },
+        "gradient_boosting": {
+          "mae": 13.899,
+          "rmse": 27.217,
+          "r2": 0.6514,
+          "mape": 38.99
+        }
+      },
+      "baseline_metrics": {
+        "persistence": {
+          "mae": 79.853,
+          "rmse": 85.834,
+          "r2": -2.467,
+          "mape": 353.31
+        },
+        "mean": {
+          "mae": 30.788,
+          "rmse": 46.317,
+          "r2": -0.0095,
+          "mape": 120.35
+        }
+      },
+      "per_city_metrics_count": 20,
+      "per_station_metrics_count": 42,
+      "per_city_sample": {
+        "Agra": {
+          "mae": 15.194,
+          "rmse": 26.552,
+          "r2": 0.4503,
+          "mape": 49.64
+        },
+        "Ahmedabad": {
+          "mae": 11.213,
+          "rmse": 21.617,
+          "r2": 0.4384,
+          "mape": 24.44
+        },
+        "Amritsar": {
+          "mae": 6.626,
+          "rmse": 11.145,
+          "r2": 0.6887,
+          "mape": 11.64
+        },
+        "Asansol": {
+          "mae": 9.535,
+          "rmse": 13.009,
+          "r2": 0.721,
+          "mape": 34.82
+        },
+        "Bengaluru": {
+          "mae": 5.518,
+          "rmse": 8.522,
+          "r2": 0.6415,
+          "mape": 21.86
+        },
+        "Bhiwadi": {
+          "mae": 22.452,
+          "rmse": 35.286,
+          "r2": 0.58,
+          "mape": 33.84
+        },
+        "Bhopal": {
+          "mae": 13.141,
+          "rmse": 30.646,
+          "r2": 0.4778,
+          "mape": 30.87
+        },
+        "Bhubaneswar": {
+          "mae": 11.726,
+          "rmse": 27.662,
+          "r2": 0.3281,
+          "mape": 60.05
+        },
+        "Bulandshahr": {
+          "mae": 18.321,
+          "rmse": 27.325,
+          "r2": 0.6246,
+          "mape": 60.45
+        },
+        "Chandigarh": {
+          "mae": 9.022,
+          "rmse": 18.677,
+          "r2": 0.4321,
+          "mape": 43.59
+        }
+      }
+    },
+    {
+      "pollutant": "pm2.5",
+      "horizon_hours": 24,
+      "status": "trained",
+      "best_model": "gradient_boosting",
+      "training_records": 602900,
+      "test_records": 129193,
+      "best_metrics": {
+        "mae": 16.082,
+        "rmse": 30.239,
+        "r2": 0.5699,
+        "mape": 47.27
+      },
+      "all_metrics": {
+        "random_forest": {
+          "mae": 16.112,
+          "rmse": 30.479,
+          "r2": 0.563,
+          "mape": 47.01
+        },
+        "gradient_boosting": {
+          "mae": 16.082,
+          "rmse": 30.239,
+          "r2": 0.5699,
+          "mape": 47.27
+        }
+      },
+      "baseline_metrics": {
+        "persistence": {
+          "mae": 41.669,
+          "rmse": 52.472,
+          "r2": -0.295,
+          "mape": 185.38
+        },
+        "mean": {
+          "mae": 30.789,
+          "rmse": 46.326,
+          "r2": -0.0094,
+          "mape": 120.17
+        }
+      },
+      "per_city_metrics_count": 20,
+      "per_station_metrics_count": 42,
+      "per_city_sample": {
+        "Agra": {
+          "mae": 16.91,
+          "rmse": 28.035,
+          "r2": 0.3875,
+          "mape": 57.97
+        },
+        "Ahmedabad": {
+          "mae": 11.525,
+          "rmse": 21.131,
+          "r2": 0.4632,
+          "mape": 25.59
+        },
+        "Amritsar": {
+          "mae": 8.231,
+          "rmse": 12.832,
+          "r2": 0.5876,
+          "mape": 14.61
+        },
+        "Asansol": {
+          "mae": 11.424,
+          "rmse": 15.405,
+          "r2": 0.6088,
+          "mape": 46.42
+        },
+        "Bengaluru": {
+          "mae": 6.654,
+          "rmse": 9.962,
+          "r2": 0.5103,
+          "mape": 26.2
+        },
+        "Bhiwadi": {
+          "mae": 24.489,
+          "rmse": 37.397,
+          "r2": 0.5283,
+          "mape": 38.37
+        },
+        "Bhopal": {
+          "mae": 13.461,
+          "rmse": 30.541,
+          "r2": 0.4815,
+          "mape": 32.35
+        },
+        "Bhubaneswar": {
+          "mae": 13.526,
+          "rmse": 29.103,
+          "r2": 0.2566,
+          "mape": 74.83
+        },
+        "Bulandshahr": {
+          "mae": 20.364,
+          "rmse": 30.3,
+          "r2": 0.5386,
+          "mape": 74.07
+        },
+        "Chandigarh": {
+          "mae": 11.999,
+          "rmse": 22.014,
+          "r2": 0.2113,
+          "mape": 59.57
+        }
+      }
+    },
+    {
+      "pollutant": "pm10",
+      "horizon_hours": 1,
+      "status": "trained",
+      "best_model": "gradient_boosting",
+      "training_records": 560221,
+      "test_records": 120048,
+      "best_metrics": {
+        "mae": 18.199,
+        "rmse": 34.766,
+        "r2": 0.8111,
+        "mape": 21.45
+      },
+      "all_metrics": {
+        "random_forest": {
+          "mae": 18.739,
+          "rmse": 35.759,
+          "r2": 0.8001,
+          "mape": 21.59
+        },
+        "gradient_boosting": {
+          "mae": 18.199,
+          "rmse": 34.766,
+          "r2": 0.8111,
+          "mape": 21.45
+        }
+      },
+      "baseline_metrics": {
+        "persistence": {
+          "mae": 54.517,
+          "rmse": 88.793,
+          "r2": -0.2325,
+          "mape": 57.41
+        },
+        "mean": {
+          "mae": 58.022,
+          "rmse": 80.56,
+          "r2": -0.0145,
+          "mape": 100.94
+        }
+      },
+      "per_city_metrics_count": 19,
+      "per_station_metrics_count": 38,
+      "per_city_sample": {
+        "Agra": {
+          "mae": 14.503,
+          "rmse": 21.826,
+          "r2": 0.8349,
+          "mape": 16.05
+        },
+        "Ahmedabad": {
+          "mae": 15.93,
+          "rmse": 26.271,
+          "r2": 0.8156,
+          "mape": 13.18
+        },
+        "Asansol": {
+          "mae": 9.358,
+          "rmse": 15.082,
+          "r2": 0.8474,
+          "mape": 16.13
+        },
+        "Bengaluru": {
+          "mae": 18.338,
+          "rmse": 44.766,
+          "r2": 0.2658,
+          "mape": 22.7
+        },
+        "Bhiwadi": {
+          "mae": 31.418,
+          "rmse": 48.237,
+          "r2": 0.8283,
+          "mape": 20.2
+        },
+        "Bhopal": {
+          "mae": 19.39,
+          "rmse": 36.739,
+          "r2": 0.7355,
+          "mape": 18.23
+        },
+        "Bhubaneswar": {
+          "mae": 12.815,
+          "rmse": 23.771,
+          "r2": 0.6874,
+          "mape": 27.65
+        },
+        "Bulandshahr": {
+          "mae": 32.785,
+          "rmse": 48.959,
+          "r2": 0.773,
+          "mape": 31.77
+        },
+        "Chandigarh": {
+          "mae": 11.806,
+          "rmse": 20.747,
+          "r2": 0.7517,
+          "mape": 26.07
+        },
+        "Chandrapur": {
+          "mae": 19.496,
+          "rmse": 27.571,
+          "r2": 0.7462,
+          "mape": 24.01
+        }
+      }
+    },
+    {
+      "pollutant": "pm10",
+      "horizon_hours": 6,
+      "status": "trained",
+      "best_model": "gradient_boosting",
+      "training_records": 560077,
+      "test_records": 120017,
+      "best_metrics": {
+        "mae": 27.36,
+        "rmse": 47.416,
+        "r2": 0.6486,
+        "mape": 34.81
+      },
+      "all_metrics": {
+        "random_forest": {
+          "mae": 27.846,
+          "rmse": 48.256,
+          "r2": 0.636,
+          "mape": 35.41
+        },
+        "gradient_boosting": {
+          "mae": 27.36,
+          "rmse": 47.416,
+          "r2": 0.6486,
+          "mape": 34.81
+        }
+      },
+      "baseline_metrics": {
+        "persistence": {
+          "mae": 199.98,
+          "rmse": 209.311,
+          "r2": -5.8479,
+          "mape": 375.71
+        },
+        "mean": {
+          "mae": 58.021,
+          "rmse": 80.562,
+          "r2": -0.0145,
+          "mape": 100.9
+        }
+      },
+      "per_city_metrics_count": 19,
+      "per_station_metrics_count": 38,
+      "per_city_sample": {
+        "Agra": {
+          "mae": 19.47,
+          "rmse": 27.777,
+          "r2": 0.7326,
+          "mape": 22.53
+        },
+        "Ahmedabad": {
+          "mae": 24.819,
+          "rmse": 39.522,
+          "r2": 0.5827,
+          "mape": 21.36
+        },
+        "Asansol": {
+          "mae": 15.903,
+          "rmse": 22.113,
+          "r2": 0.672,
+          "mape": 29.48
+        },
+        "Bengaluru": {
+          "mae": 23.21,
+          "rmse": 47.84,
+          "r2": 0.1623,
+          "mape": 29.35
+        },
+        "Bhiwadi": {
+          "mae": 49.616,
+          "rmse": 74.522,
+          "r2": 0.5901,
+          "mape": 32.25
+        },
+        "Bhopal": {
+          "mae": 26.668,
+          "rmse": 47.042,
+          "r2": 0.5664,
+          "mape": 27.74
+        },
+        "Bhubaneswar": {
+          "mae": 19.508,
+          "rmse": 34.146,
+          "r2": 0.3552,
+          "mape": 47.57
+        },
+        "Bulandshahr": {
+          "mae": 49.966,
+          "rmse": 70.87,
+          "r2": 0.5243,
+          "mape": 56.2
+        },
+        "Chandigarh": {
+          "mae": 18.361,
+          "rmse": 28.681,
+          "r2": 0.5255,
+          "mape": 45.43
+        },
+        "Chandrapur": {
+          "mae": 26.54,
+          "rmse": 35.126,
+          "r2": 0.5881,
+          "mape": 36.94
+        }
+      }
+    },
+    {
+      "pollutant": "pm10",
+      "horizon_hours": 24,
+      "status": "trained",
+      "best_model": "gradient_boosting",
+      "training_records": 559561,
+      "test_records": 119906,
+      "best_metrics": {
+        "mae": 31.0,
+        "rmse": 52.341,
+        "r2": 0.5719,
+        "mape": 41.86
+      },
+      "all_metrics": {
+        "random_forest": {
+          "mae": 31.683,
+          "rmse": 53.071,
+          "r2": 0.5599,
+          "mape": 44.08
+        },
+        "gradient_boosting": {
+          "mae": 31.0,
+          "rmse": 52.341,
+          "r2": 0.5719,
+          "mape": 41.86
+        }
+      },
+      "baseline_metrics": {
+        "persistence": {
+          "mae": 122.463,
+          "rmse": 133.578,
+          "r2": -1.7879,
+          "mape": 239.84
+        },
+        "mean": {
+          "mae": 58.017,
+          "rmse": 80.573,
+          "r2": -0.0143,
+          "mape": 100.57
+        }
+      },
+      "per_city_metrics_count": 19,
+      "per_station_metrics_count": 38,
+      "per_city_sample": {
+        "Agra": {
+          "mae": 21.253,
+          "rmse": 29.767,
+          "r2": 0.6931,
+          "mape": 24.79
+        },
+        "Ahmedabad": {
+          "mae": 27.155,
+          "rmse": 40.833,
+          "r2": 0.5548,
+          "mape": 24.44
+        },
+        "Asansol": {
+          "mae": 18.251,
+          "rmse": 25.452,
+          "r2": 0.5654,
+          "mape": 35.77
+        },
+        "Bengaluru": {
+          "mae": 24.267,
+          "rmse": 47.313,
+          "r2": 0.1812,
+          "mape": 30.54
+        },
+        "Bhiwadi": {
+          "mae": 53.48,
+          "rmse": 76.67,
+          "r2": 0.5663,
+          "mape": 37.53
+        },
+        "Bhopal": {
+          "mae": 28.072,
+          "rmse": 47.828,
+          "r2": 0.5519,
+          "mape": 30.21
+        },
+        "Bhubaneswar": {
+          "mae": 22.132,
+          "rmse": 36.191,
+          "r2": 0.2759,
+          "mape": 60.12
+        },
+        "Bulandshahr": {
+          "mae": 57.699,
+          "rmse": 80.62,
+          "r2": 0.3846,
+          "mape": 72.01
+        },
+        "Chandigarh": {
+          "mae": 21.028,
+          "rmse": 31.148,
+          "r2": 0.4404,
+          "mape": 54.97
+        },
+        "Chandrapur": {
+          "mae": 30.566,
+          "rmse": 40.384,
+          "r2": 0.4557,
+          "mape": 44.8
+        }
+      }
+    }
+  ],
+  "station_models": [
+    {
+      "station": "Delhi (City Average)",
+      "pollutant": "pm2.5",
+      "horizon_hours": 1,
+      "status": "trained",
+      "best_model": "random_forest",
+      "training_records": 15621,
+      "test_records": 3348,
+      "best_metrics": {
+        "mae": 7.655,
+        "rmse": 12.879,
+        "r2": 0.9618,
+        "mape": 12.57
+      },
+      "baseline_persistence": {
+        "mae": 52.681,
+        "rmse": 81.723,
+        "r2": -0.5381,
+        "mape": 52.53
+      }
+    },
+    {
+      "station": "Delhi (City Average)",
+      "pollutant": "pm10",
+      "horizon_hours": 1,
+      "status": "trained",
+      "best_model": "random_forest",
+      "training_records": 15621,
+      "test_records": 3348,
+      "best_metrics": {
+        "mae": 15.132,
+        "rmse": 22.514,
+        "r2": 0.9455,
+        "mape": 11.82
+      },
+      "baseline_persistence": {
+        "mae": 78.523,
+        "rmse": 106.428,
+        "r2": -0.2183,
+        "mape": 54.94
+      }
+    },
+    {
+      "station": "Mumbai (City Average)",
+      "pollutant": "pm2.5",
+      "horizon_hours": 1,
+      "status": "trained",
+      "best_model": "gradient_boosting",
+      "training_records": 15622,
+      "test_records": 3348,
+      "best_metrics": {
+        "mae": 3.006,
+        "rmse": 8.379,
+        "r2": 0.8921,
+        "mape": 8.72
+      },
+      "baseline_persistence": {
+        "mae": 20.713,
+        "rmse": 26.279,
+        "r2": -0.0611,
+        "mape": 109.83
+      }
+    },
+    {
+      "station": "Mumbai (City Average)",
+      "pollutant": "pm10",
+      "horizon_hours": 1,
+      "status": "trained",
+      "best_model": "gradient_boosting",
+      "training_records": 15622,
+      "test_records": 3348,
+      "best_metrics": {
+        "mae": 6.258,
+        "rmse": 11.131,
+        "r2": 0.9335,
+        "mape": 8.13
+      },
+      "baseline_persistence": {
+        "mae": 40.483,
+        "rmse": 49.398,
+        "r2": -0.3092,
+        "mape": 82.7
+      }
+    },
+    {
+      "station": "Bengaluru (City Average)",
+      "pollutant": "pm2.5",
+      "horizon_hours": 1,
+      "status": "trained",
+      "best_model": "random_forest",
+      "training_records": 15617,
+      "test_records": 3347,
+      "best_metrics": {
+        "mae": 4.248,
+        "rmse": 7.406,
+        "r2": 0.7811,
+        "mape": 16.2
+      },
+      "baseline_persistence": {
+        "mae": 18.778,
+        "rmse": 21.365,
+        "r2": -0.8214,
+        "mape": 96.15
+      }
+    },
+    {
+      "station": "Bengaluru (City Average)",
+      "pollutant": "pm10",
+      "horizon_hours": 1,
+      "status": "trained",
+      "best_model": "gradient_boosting",
+      "training_records": 15617,
+      "test_records": 3347,
+      "best_metrics": {
+        "mae": 9.904,
+        "rmse": 16.264,
+        "r2": 0.7022,
+        "mape": 12.3
+      },
+      "baseline_persistence": {
+        "mae": 44.715,
+        "rmse": 49.85,
+        "r2": -1.7976,
+        "mape": 72.49
+      }
+    },
+    {
+      "station": "Chennai (City Average)",
+      "pollutant": "pm2.5",
+      "horizon_hours": 1,
+      "status": "trained",
+      "best_model": "random_forest",
+      "training_records": 15665,
+      "test_records": 3357,
+      "best_metrics": {
+        "mae": 5.175,
+        "rmse": 10.884,
+        "r2": 0.7784,
+        "mape": 17.25
+      },
+      "baseline_persistence": {
+        "mae": 19.003,
+        "rmse": 29.458,
+        "r2": -0.6229,
+        "mape": 43.72
+      }
+    },
+    {
+      "station": "Chennai (City Average)",
+      "pollutant": "pm10",
+      "horizon_hours": 1,
+      "status": "trained",
+      "best_model": "random_forest",
+      "training_records": 15665,
+      "test_records": 3357,
+      "best_metrics": {
+        "mae": 15.561,
+        "rmse": 27.714,
+        "r2": 0.571,
+        "mape": 18.66
+      },
+      "baseline_persistence": {
+        "mae": 43.298,
+        "rmse": 59.579,
+        "r2": -0.9827,
+        "mape": 42.14
+      }
+    },
+    {
+      "station": "Kolkata (City Average)",
+      "pollutant": "pm2.5",
+      "horizon_hours": 1,
+      "status": "trained",
+      "best_model": "random_forest",
+      "training_records": 15622,
+      "test_records": 3348,
+      "best_metrics": {
+        "mae": 3.385,
+        "rmse": 6.509,
+        "r2": 0.9175,
+        "mape": 9.2
+      },
+      "baseline_persistence": {
+        "mae": 20.101,
+        "rmse": 24.463,
+        "r2": -0.1655,
+        "mape": 83.8
+      }
+    },
+    {
+      "station": "Kolkata (City Average)",
+      "pollutant": "pm10",
+      "horizon_hours": 1,
+      "status": "trained",
+      "best_model": "random_forest",
+      "training_records": 15622,
+      "test_records": 3348,
+      "best_metrics": {
+        "mae": 6.389,
+        "rmse": 12.521,
+        "r2": 0.9058,
+        "mape": 8.31
+      },
+      "baseline_persistence": {
+        "mae": 45.122,
+        "rmse": 53.09,
+        "r2": -0.6929,
+        "mape": 91.93
+      }
+    },
+    {
+      "station": "Hyderabad (City Average)",
+      "pollutant": "pm2.5",
+      "horizon_hours": 1,
+      "status": "trained",
+      "best_model": "random_forest",
+      "training_records": 15622,
+      "test_records": 3348,
+      "best_metrics": {
+        "mae": 2.405,
+        "rmse": 5.126,
+        "r2": 0.7076,
+        "mape": 8.77
+      },
+      "baseline_persistence": {
+        "mae": 12.006,
+        "rmse": 14.593,
+        "r2": -1.3696,
+        "mape": 53.85
+      }
+    },
+    {
+      "station": "Hyderabad (City Average)",
+      "pollutant": "pm10",
+      "horizon_hours": 1,
+      "status": "trained",
+      "best_model": "gradient_boosting",
+      "training_records": 15622,
+      "test_records": 3348,
+      "best_metrics": {
+        "mae": 4.307,
+        "rmse": 10.366,
+        "r2": 0.6958,
+        "mape": 6.61
+      },
+      "baseline_persistence": {
+        "mae": 19.532,
+        "rmse": 25.419,
+        "r2": -0.8289,
+        "mape": 36.72
+      }
+    },
+    {
+      "station": "Jaipur (City Average)",
+      "pollutant": "pm2.5",
+      "horizon_hours": 1,
+      "status": "trained",
+      "best_model": "random_forest",
+      "training_records": 15623,
+      "test_records": 3348,
+      "best_metrics": {
+        "mae": 6.405,
+        "rmse": 11.194,
+        "r2": 0.8382,
+        "mape": 13.37
+      },
+      "baseline_persistence": {
+        "mae": 20.314,
+        "rmse": 31.303,
+        "r2": -0.2654,
+        "mape": 37.22
+      }
+    },
+    {
+      "station": "Jaipur (City Average)",
+      "pollutant": "pm10",
+      "horizon_hours": 1,
+      "status": "trained",
+      "best_model": "random_forest",
+      "training_records": 15621,
+      "test_records": 3348,
+      "best_metrics": {
+        "mae": 14.425,
+        "rmse": 22.273,
+        "r2": 0.8428,
+        "mape": 14.11
+      },
+      "baseline_persistence": {
+        "mae": 40.43,
+        "rmse": 57.46,
+        "r2": -0.0464,
+        "mape": 44.42
+      }
+    },
+    {
+      "station": "Lucknow (City Average)",
+      "pollutant": "pm2.5",
+      "horizon_hours": 1,
+      "status": "trained",
+      "best_model": "random_forest",
+      "training_records": 15622,
+      "test_records": 3348,
+      "best_metrics": {
+        "mae": 6.821,
+        "rmse": 13.631,
+        "r2": 0.857,
+        "mape": 17.77
+      },
+      "baseline_persistence": {
+        "mae": 28.468,
+        "rmse": 37.1,
+        "r2": -0.0594,
+        "mape": 107.63
+      }
+    },
+    {
+      "station": "Lucknow (City Average)",
+      "pollutant": "pm10",
+      "horizon_hours": 1,
+      "status": "trained",
+      "best_model": "gradient_boosting",
+      "training_records": 15622,
+      "test_records": 3348,
+      "best_metrics": {
+        "mae": 12.963,
+        "rmse": 21.265,
+        "r2": 0.8677,
+        "mape": 19.84
+      },
+      "baseline_persistence": {
+        "mae": 56.246,
+        "rmse": 66.861,
+        "r2": -0.3082,
+        "mape": 119.66
+      }
+    }
+  ]
+}

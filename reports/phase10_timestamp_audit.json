@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-12-17 17:11:14 UTC",
+  "by_source_and_timezone": [
+    {
+      "data_source": "AQMSAT_INDIA_AQ_PORTAL",
+      "timezone": "Asia/Kolkata",
+      "total": 10884709,
+      "valid_local": 10884709,
+      "missing_local": 0,
+      "valid_utc": 57803,
+      "missing_utc": 10826906
+    },
+    {
+      "data_source": "INDIA_AQ_PORTAL",
+      "timezone": "Asia/Kolkata",
+      "total": 1711401,
+      "valid_local": 1711401,
+      "missing_local": 0,
+      "valid_utc": 1711401,
+      "missing_utc": 0
+    },
+    {
+      "data_source": "OPENAQ_API_V3",
+      "timezone": "Asia/Kolkata",
+      "total": 904217,
+      "valid_local": 904217,
+      "missing_local": 0,
+      "valid_utc": 904217,
+      "missing_utc": 0
+    }
+  ],
+  "ist_utc_sample_checked": 5000,
+  "ist_utc_consistent": 5000,
+  "ist_utc_inconsistent": 0
+}

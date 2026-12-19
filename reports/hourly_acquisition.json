@@ -1,0 +1,477 @@
+{
+  "started_at": "2026-12-17 11:41:58",
+  "total_hourly_cities": 339,
+  "max_cities": 80,
+  "processed": 80,
+  "total_new": 9026884,
+  "failed": 0,
+  "results": [
+    {
+      "city": "Agartala",
+      "status": "skipped_resumed",
+      "new": 0
+    },
+    {
+      "city": "Agra",
+      "status": "skipped_resumed",
+      "new": 0
+    },
+    {
+      "city": "Ahmedabad",
+      "status": "skipped_resumed",
+      "new": 0
+    },
+    {
+      "city": "Ahmednagar",
+      "status": "skipped_resumed",
+      "new": 0
+    },
+    {
+      "city": "Aizawl",
+      "status": "skipped_resumed",
+      "new": 0
+    },
+    {
+      "city": "Ajmer",
+      "status": "skipped_resumed",
+      "new": 0
+    },
+    {
+      "city": "Akola",
+      "status": "skipped_resumed",
+      "new": 0
+    },
+    {
+      "city": "Alibaug",
+      "status": "skipped_resumed",
+      "new": 0
+    },
+    {
+      "city": "Alwar",
+      "status": "skipped_resumed",
+      "new": 0
+    },
+    {
+      "city": "Amaravati",
+      "status": "skipped_resumed",
+      "new": 0
+    },
+    {
+      "city": "Ambala",
+      "status": "skipped_resumed",
+      "new": 0
+    },
+    {
+      "city": "Ambernath",
+      "status": "skipped_resumed",
+      "new": 0
+    },
+    {
+      "city": "Amravati",
+      "status": "skipped_resumed",
+      "new": 0
+    },
+    {
+      "city": "Amritsar",
+      "status": "skipped_resumed",
+      "new": 0
+    },
+    {
+      "city": "Anantapur",
+      "status": "success",
+      "new": 132208,
+      "error": ""
+    },
+    {
+      "city": "Angul",
+      "status": "success",
+      "new": 106642,
+      "error": ""
+    },
+    {
+      "city": "Ankleshwar",
+      "status": "success",
+      "new": 209510,
+      "error": ""
+    },
+    {
+      "city": "Anpara",
+      "status": "success",
+      "new": 5046,
+      "error": ""
+    },
+    {
+      "city": "Araria",
+      "status": "success",
+      "new": 145210,
+      "error": ""
+    },
+    {
+      "city": "Ariyalur",
+      "status": "success",
+      "new": 85030,
+      "error": ""
+    },
+    {
+      "city": "Arrah",
+      "status": "success",
+      "new": 141254,
+      "error": ""
+    },
+    {
+      "city": "Asansol",
+      "status": "success",
+      "new": 228911,
+      "error": ""
+    },
+    {
+      "city": "Aurangabad (Bihar)",
+      "status": "success",
+      "new": 118862,
+      "error": ""
+    },
+    {
+      "city": "Aurangabad (Maharashtra)",
+      "status": "success",
+      "new": 166467,
+      "error": ""
+    },
+    {
+      "city": "Baddi",
+      "status": "success",
+      "new": 158588,
+      "error": ""
+    },
+    {
+      "city": "Badlapur",
+      "status": "success",
+      "new": 117274,
+      "error": ""
+    },
+    {
+      "city": "Bagalkot",
+      "status": "success",
+      "new": 218354,
+      "error": ""
+    },
+    {
+      "city": "Baghpat",
+      "status": "success",
+      "new": 128111,
+      "error": ""
+    },
+    {
+      "city": "Bahadurgarh",
+      "status": "success",
+      "new": 195602,
+      "error": ""
+    },
+    {
+      "city": "Balasore",
+      "status": "success",
+      "new": 107260,
+      "error": ""
+    },
+    {
+      "city": "Ballabgarh",
+      "status": "success",
+      "new": 201186,
+      "error": ""
+    },
+    {
+      "city": "Banka",
+      "status": "success",
+      "new": 864,
+      "error": ""
+    },
+    {
+      "city": "Banswara",
+      "status": "success",
+      "new": 126486,
+      "error": ""
+    },
+    {
+      "city": "Baran",
+      "status": "success",
+      "new": 122222,
+      "error": ""
+    },
+    {
+      "city": "Baraut",
+      "status": "success",
+      "new": 9796,
+      "error": ""
+    },
+    {
+      "city": "Barbil",
+      "status": "success",
+      "new": 107238,
+      "error": ""
+    },
+    {
+      "city": "Bareilly",
+      "status": "success",
+      "new": 141748,
+      "error": ""
+    },
+    {
+      "city": "Baripada",
+      "status": "success",
+      "new": 134082,
+      "error": ""
+    },
+    {
+      "city": "Barmer",
+      "status": "success",
+      "new": 129396,
+      "error": ""
+    },
+    {
+      "city": "Barrackpore",
+      "status": "success",
+      "new": 101120,
+      "error": ""
+    },
+    {
+      "city": "Bathinda",
+      "status": "success",
+      "new": 208590,
+      "error": ""
+    },
+    {
+      "city": "Beed",
+      "status": "success",
+      "new": 25096,
+      "error": ""
+    },
+    {
+      "city": "Begusarai",
+      "status": "success",
+      "new": 113148,
+      "error": ""
+    },
+    {
+      "city": "Belapur",
+      "status": "success",
+      "new": 118478,
+      "error": ""
+    },
+    {
+      "city": "Belgaum",
+      "status": "success",
+      "new": 102756,
+      "error": ""
+    },
+    {
+      "city": "Bengaluru",
+      "status": "success",
+      "new": 221090,
+      "error": ""
+    },
+    {
+      "city": "Bettiah",
+      "status": "success",
+      "new": 130654,
+      "error": ""
+    },
+    {
+      "city": "Bhagalpur",
+      "status": "success",
+      "new": 165181,
+      "error": ""
+    },
+    {
+      "city": "Bharatpur",
+      "status": "success",
+      "new": 130902,
+      "error": ""
+    },
+    {
+      "city": "Bhavnagar",
+      "status": "success",
+      "new": 30286,
+      "error": ""
+    },
+    {
+      "city": "Bhilai",
+      "status": "success",
+      "new": 144600,
+      "error": ""
+    },
+    {
+      "city": "Bhilwara",
+      "status": "success",
+      "new": 119764,
+      "error": ""
+    },
+    {
+      "city": "Bhiwadi",
+      "status": "success",
+      "new": 232111,
+      "error": ""
+    },
+    {
+      "city": "Bhiwandi",
+      "status": "success",
+      "new": 114192,
+      "error": ""
+    },
+    {
+      "city": "Bhiwani",
+      "status": "success",
+      "new": 195234,
+      "error": ""
+    },
+    {
+      "city": "Bhopal",
+      "status": "success",
+      "new": 181641,
+      "error": ""
+    },
+    {
+      "city": "Bhubaneswar",
+      "status": "success",
+      "new": 106549,
+      "error": ""
+    },
+    {
+      "city": "Bidar",
+      "status": "success",
+      "new": 22800,
+      "error": ""
+    },
+    {
+      "city": "Bihar Sharif",
+      "status": "success",
+      "new": 135996,
+      "error": ""
+    },
+    {
+      "city": "Bikaner",
+      "status": "success",
+      "new": 129634,
+      "error": ""
+    },
+    {
+      "city": "Bilaspur",
+      "status": "success",
+      "new": 164632,
+      "error": ""
+    },
+    {
+      "city": "Bileipada",
+      "status": "success",
+      "new": 128340,
+      "error": ""
+    },
+    {
+      "city": "Boisar",
+      "status": "success",
+      "new": 104474,
+      "error": ""
+    },
+    {
+      "city": "Brajrajnagar",
+      "status": "success",
+      "new": 184514,
+      "error": ""
+    },
+    {
+      "city": "Bulandshahr",
+      "status": "success",
+      "new": 237742,
+      "error": ""
+    },
+    {
+      "city": "Bundi",
+      "status": "success",
+      "new": 124288,
+      "error": ""
+    },
+    {
+      "city": "Buxar",
+      "status": "success",
+      "new": 104012,
+      "error": ""
+    },
+    {
+      "city": "Byasanagar",
+      "status": "success",
+      "new": 102706,
+      "error": ""
+    },
+    {
+      "city": "Byrnihat (Assam)",
+      "status": "success",
+      "new": 116132,
+      "error": ""
+    },
+    {
+      "city": "Byrnihat (Meghalaya)",
+      "status": "success",
+      "new": 11916,
+      "error": ""
+    },
+    {
+      "city": "Chamarajanagar",
+      "status": "success",
+      "new": 199274,
+      "error": ""
+    },
+    {
+      "city": "Chandigarh",
+      "status": "success",
+      "new": 209897,
+      "error": ""
+    },
+    {
+      "city": "Chandrapur",
+      "status": "success",
+      "new": 229282,
+      "error": ""
+    },
+    {
+      "city": "Charkhi Dadri",
+      "status": "success",
+      "new": 198836,
+      "error": ""
+    },
+    {
+      "city": "Chengalpattu",
+      "status": "success",
+      "new": 54028,
+      "error": ""
+    },
+    {
+      "city": "Chennai",
+      "status": "success",
+      "new": 203864,
+      "error": ""
+    },
+    {
+      "city": "Chhal",
+      "status": "success",
+      "new": 120124,
+      "error": ""
+    },
+    {
+      "city": "Chhapra",
+      "status": "success",
+      "new": 148572,
+      "error": ""
+    },
+    {
+      "city": "Chikkaballapur",
+      "status": "success",
+      "new": 214718,
+      "error": ""
+    },
+    {
+      "city": "Chikkamagaluru",
+      "status": "success",
+      "new": 202364,
+      "error": ""
+    }
+  ],
+  "finished_at": "2026-12-17 12:20:14"
+}

@@ -1,0 +1,173 @@
+{
+  "generated_at": "2026-12-17 19:00:19 UTC",
+  "dashboard_smoke_test": "PASS (10 modules imported)",
+  "task1_reconciliation": {
+    "total_reconciled": 13500327,
+    "by_granularity": {
+      "daily_aqi": 557110,
+      "hourly": 12817917,
+      "monthly": 125300
+    },
+    "by_source": {
+      "AQMSAT_INDIA_AQ_PORTAL": 10884709,
+      "INDIA_AQ_PORTAL": 1711401,
+      "OPENAQ_API_V3": 904217
+    },
+    "csv_path": "reports\\phase10_source_reconciliation.csv"
+  },
+  "task2_daily_aqi": {
+    "aqo_aqi_count": 557110,
+    "daily_aqi_table_count": 557110,
+    "exact_overlap_count": 557110,
+    "value_mismatch_count": 0,
+    "canonical_source": "daily_aqi",
+    "note": "Both tables store identical CPCB daily AQI records (exact 1:1 mirror). daily_aqi is designated canonical for daily AQI reporting; air_quality_observations retains pollutant_code='aqi' for unified time-series queries and must be filtered out when summing pollutant observations to avoid double-counting."
+  },
+  "task3_timestamps": {
+    "generated_at": "2026-12-17 17:11:14 UTC",
+    "by_source_and_timezone": [
+      {
+        "data_source": "AQMSAT_INDIA_AQ_PORTAL",
+        "timezone": "Asia/Kolkata",
+        "total": 10884709,
+        "valid_local": 10884709,
+        "missing_local": 0,
+        "valid_utc": 57803,
+        "missing_utc": 10826906
+      },
+      {
+        "data_source": "INDIA_AQ_PORTAL",
+        "timezone": "Asia/Kolkata",
+        "total": 1711401,
+        "valid_local": 1711401,
+        "missing_local": 0,
+        "valid_utc": 1711401,
+        "missing_utc": 0
+      },
+      {
+        "data_source": "OPENAQ_API_V3",
+        "timezone": "Asia/Kolkata",
+        "total": 904217,
+        "valid_local": 904217,
+        "missing_local": 0,
+        "valid_utc": 904217,
+        "missing_utc": 0
+      }
+    ],
+    "ist_utc_sample_checked": 5000,
+    "ist_utc_consistent": 5000,
+    "ist_utc_inconsistent": 0
+  },
+  "task4_model_comparison": {
+    "exposed_horizons_beating_baseline": {
+      "pm2.5": [
+        6,
+        24
+      ],
+      "pm10": [
+        6,
+        24
+      ]
+    },
+    "root_cause_findings": {
+      "persistence_bug_in_training_pipeline": "models/training_pipeline.py baseline_persistence(y_train, test_len) returned a constant np.full(test_len, y_train[-1]) instead of y(t) predicting y(t+h), inflating persistence MAE to 38.134 (1h), 79.853 (6h), 41.669 (24h). True persistence y_hat(t+h)=y(t) is evaluated here.",
+      "high_station_r2_explanation": "Hourly PM2.5/PM10 exhibits strong 1h autocorrelation (lag_1h / current value_avg), so single-station 1h R2 >= 0.90 reflects strong short-term persistence rather than long-range skill."
+    }
+  },
+  "task5_quality_reconciliation": {
+    "by_source_and_flag": [
+      {
+        "data_source": "AQMSAT_INDIA_AQ_PORTAL",
+        "quality_flag": "valid",
+        "total": 10884581,
+        "is_null": 0,
+        "is_negative": 0,
+        "is_gt_2000_pm": 0,
+        "is_oob_physical": 0
+      },
+      {
+        "data_source": "AQMSAT_INDIA_AQ_PORTAL",
+        "quality_flag": "missing_value",
+        "total": 128,
+        "is_null": 128,
+        "is_negative": 0,
+        "is_gt_2000_pm": 0,
+        "is_oob_physical": 0
+      },
+      {
+        "data_source": "INDIA_AQ_PORTAL",
+        "quality_flag": "valid",
+        "total": 1711401,
+        "is_null": 0,
+        "is_negative": 0,
+        "is_gt_2000_pm": 0,
+        "is_oob_physical": 0
+      },
+      {
+        "data_source": "OPENAQ_API_V3",
+        "quality_flag": "valid",
+        "total": 902727,
+        "is_null": 0,
+        "is_negative": 0,
+        "is_gt_2000_pm": 0,
+        "is_oob_physical": 0
+      },
+      {
+        "data_source": "OPENAQ_API_V3",
+        "quality_flag": "flagged_by_source",
+        "total": 933,
+        "is_null": 0,
+        "is_negative": 0,
+        "is_gt_2000_pm": 23,
+        "is_oob_physical": 17
+      },
+      {
+        "data_source": "OPENAQ_API_V3",
+        "quality_flag": "suspect_negative",
+        "total": 548,
+        "is_null": 0,
+        "is_negative": 548,
+        "is_gt_2000_pm": 0,
+        "is_oob_physical": 548
+      },
+      {
+        "data_source": "OPENAQ_API_V3",
+        "quality_flag": "suspected_outlier",
+        "total": 9,
+        "is_null": 0,
+        "is_negative": 0,
+        "is_gt_2000_pm": 9,
+        "is_oob_physical": 9
+      }
+    ],
+    "negative_within_tracked_pollutants_overlap": 548,
+    "values_above_2000_by_pollutant": {
+      "pm10": 20,
+      "pm2.5": 12
+    }
+  },
+  "task6_openaq_progress": {
+    "locations_total": 788,
+    "locations_with_completed_pm_sensors": 52,
+    "pm25_pm10_sensors": {
+      "total": 1458,
+      "completed": 57,
+      "pending": 1400,
+      "failed": 1,
+      "in_progress": 0
+    },
+    "by_pollutant": {
+      "pm10": {
+        "completed": 5,
+        "pending": 675
+      },
+      "pm2.5": {
+        "completed": 52,
+        "failed": 1,
+        "pending": 725
+      }
+    },
+    "total_openaq_observations_in_db": 1391237
+  },
+  "nationwide_openaq_complete": false
+}

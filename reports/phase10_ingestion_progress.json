@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-12-17 18:59:18 UTC",
+  "batch_config": {
+    "pollutants": [
+      "pm2.5",
+      "pm10"
+    ],
+    "start_date": "2015-01-01",
+    "chunk_days": 365,
+    "max_sensors": 3
+  },
+  "batch_result": {
+    "job_id": 2742,
+    "sensors_processed": 3,
+    "records_downloaded": 62604,
+    "records_inserted": 62600,
+    "records_skipped": 0,
+    "records_rejected": 0,
+    "failed_chunks": 2
+  },
+  "before_snapshot": {
+    "locations_total": 788,
+    "locations_with_completed_pm_sensors": 50,
+    "pm25_pm10_sensors": {
+      "total": 1458,
+      "completed": 55,
+      "pending": 1402,
+      "failed": 1,
+      "in_progress": 0
+    },
+    "by_pollutant": {
+      "pm10": {
+        "completed": 5,
+        "pending": 675
+      },
+      "pm2.5": {
+        "completed": 50,
+        "failed": 1,
+        "pending": 727
+      }
+    },
+    "total_openaq_observations_in_db": 1328637
+  },
+  "after_snapshot": {
+    "locations_total": 788,
+    "locations_with_completed_pm_sensors": 52,
+    "pm25_pm10_sensors": {
+      "total": 1458,
+      "completed": 57,
+      "pending": 1400,
+      "failed": 1,
+      "in_progress": 0
+    },
+    "by_pollutant": {
+      "pm10": {
+        "completed": 5,
+        "pending": 675
+      },
+      "pm2.5": {
+        "completed": 52,
+        "failed": 1,
+        "pending": 725
+      }
+    },
+    "total_openaq_observations_in_db": 1391237
+  },
+  "nationwide_complete": false
+}

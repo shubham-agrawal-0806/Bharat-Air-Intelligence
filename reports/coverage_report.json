@@ -1,0 +1,2376 @@
+{
+  "generated_at": "2026-12-17 12:58:55 UTC",
+  "summary": {
+    "total_observations": 13500327,
+    "historical_observations": 13375027,
+    "live_observations": 0,
+    "total_stations": 1452,
+    "total_cities": 362,
+    "total_states": 34,
+    "distinct_pollutants": 7,
+    "earliest_obs": "2015-01-01 00:00:00",
+    "latest_obs": "2026-12-17 22:30:00",
+    "flagged_records": 1481
+  },
+  "granularity_breakdown": [
+    {
+      "record_category": "hourly",
+      "total_obs": 11913700,
+      "stations": 162,
+      "first_obs": "2015-01-01 06:30:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "record_category": "daily_aqi",
+      "total_obs": 557110,
+      "stations": 341,
+      "first_obs": "2015-05-01 00:00:00",
+      "last_obs": "2026-12-16 00:00:00"
+    },
+    {
+      "record_category": "openaq_nationwide",
+      "total_obs": 494204,
+      "stations": 25,
+      "first_obs": "2016-02-05 19:30:00",
+      "last_obs": "2026-12-17 15:00:00"
+    },
+    {
+      "record_category": "openaq_sample_5cities",
+      "total_obs": 410013,
+      "stations": 5,
+      "first_obs": "2016-02-05 19:00:00",
+      "last_obs": "2026-12-17 13:00:00"
+    },
+    {
+      "record_category": "monthly_avg",
+      "total_obs": 125300,
+      "stations": 338,
+      "first_obs": "2015-01-01 00:00:00",
+      "last_obs": "2026-12-01 00:00:00"
+    }
+  ],
+  "state_coverage": [
+    {
+      "state": "Rajasthan",
+      "cities": 38,
+      "stations": 87,
+      "total_obs": 1690303,
+      "first_obs": "2015-11-01 00:00:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "state": "Maharashtra",
+      "cities": 39,
+      "stations": 91,
+      "total_obs": 1619683,
+      "first_obs": "2015-01-01 00:00:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "state": "Bihar",
+      "cities": 34,
+      "stations": 81,
+      "total_obs": 1512149,
+      "first_obs": "2015-06-01 00:00:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "state": "Karnataka",
+      "cities": 27,
+      "stations": 64,
+      "total_obs": 1274404,
+      "first_obs": "2015-01-01 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "state": "Uttar Pradesh",
+      "cities": 29,
+      "stations": 66,
+      "total_obs": 1060382,
+      "first_obs": "2015-01-01 00:00:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "state": "Haryana",
+      "cities": 26,
+      "stations": 57,
+      "total_obs": 1044765,
+      "first_obs": "2015-01-01 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "state": "Odisha",
+      "cities": 17,
+      "stations": 42,
+      "total_obs": 1004150,
+      "first_obs": "2017-12-01 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "state": "West Bengal",
+      "cities": 7,
+      "stations": 17,
+      "total_obs": 590623,
+      "first_obs": "2015-11-01 00:00:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "state": "Tamil Nadu",
+      "cities": 27,
+      "stations": 57,
+      "total_obs": 455069,
+      "first_obs": "2015-01-01 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "state": "Chhattisgarh",
+      "cities": 8,
+      "stations": 19,
+      "total_obs": 441719,
+      "first_obs": "2021-09-01 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "state": "Delhi",
+      "cities": 1,
+      "stations": 8,
+      "total_obs": 411384,
+      "first_obs": "2015-01-01 00:00:00",
+      "last_obs": "2026-12-17 21:30:00"
+    },
+    {
+      "state": "Gujarat",
+      "cities": 11,
+      "stations": 24,
+      "total_obs": 381234,
+      "first_obs": "2015-01-01 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "state": "Telangana",
+      "cities": 1,
+      "stations": 4,
+      "total_obs": 356723,
+      "first_obs": "2015-01-01 00:00:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "state": "Punjab",
+      "cities": 8,
+      "stations": 17,
+      "total_obs": 312392,
+      "first_obs": "2017-02-01 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "cities": 17,
+      "stations": 35,
+      "total_obs": 273502,
+      "first_obs": "2016-06-01 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "state": "Madhya Pradesh",
+      "cities": 15,
+      "stations": 31,
+      "total_obs": 229823,
+      "first_obs": "2017-11-01 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "state": "Chandigarh",
+      "cities": 1,
+      "stations": 3,
+      "total_obs": 213066,
+      "first_obs": "2019-08-01 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "state": "Himachal Pradesh",
+      "cities": 1,
+      "stations": 3,
+      "total_obs": 160604,
+      "first_obs": "2022-03-01 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "state": "Assam",
+      "cities": 6,
+      "stations": 13,
+      "total_obs": 127458,
+      "first_obs": "2019-02-01 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "state": "Unknown",
+      "cities": 3,
+      "stations": 9,
+      "total_obs": 106345,
+      "first_obs": "2016-03-22 03:30:00",
+      "last_obs": "2019-10-17 00:00:00"
+    },
+    {
+      "state": "Tripura",
+      "cities": 1,
+      "stations": 2,
+      "total_obs": 96440,
+      "first_obs": "2020-11-01 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "state": "Mizoram",
+      "cities": 1,
+      "stations": 2,
+      "total_obs": 87192,
+      "first_obs": "2020-03-01 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "state": "Kerala",
+      "cities": 8,
+      "stations": 16,
+      "total_obs": 17313,
+      "first_obs": "2017-06-01 00:00:00",
+      "last_obs": "2026-12-16 00:00:00"
+    },
+    {
+      "state": "Meghalaya",
+      "cities": 2,
+      "stations": 5,
+      "total_obs": 14502,
+      "first_obs": "2019-08-01 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "state": "Uttarakhand",
+      "cities": 3,
+      "stations": 6,
+      "total_obs": 4559,
+      "first_obs": "2022-04-01 00:00:00",
+      "last_obs": "2026-12-16 00:00:00"
+    },
+    {
+      "state": "Jharkhand",
+      "cities": 3,
+      "stations": 6,
+      "total_obs": 3150,
+      "first_obs": "2017-04-01 00:00:00",
+      "last_obs": "2026-12-16 00:00:00"
+    },
+    {
+      "state": "Nagaland",
+      "cities": 1,
+      "stations": 2,
+      "total_obs": 2471,
+      "first_obs": "2020-09-01 00:00:00",
+      "last_obs": "2026-12-16 00:00:00"
+    },
+    {
+      "state": "Puducherry",
+      "cities": 1,
+      "stations": 2,
+      "total_obs": 2459,
+      "first_obs": "2021-01-01 00:00:00",
+      "last_obs": "2026-12-16 00:00:00"
+    },
+    {
+      "state": "Jammu and Kashmir",
+      "cities": 2,
+      "stations": 4,
+      "total_obs": 1898,
+      "first_obs": "2021-02-01 00:00:00",
+      "last_obs": "2026-12-16 00:00:00"
+    },
+    {
+      "state": "Sikkim",
+      "cities": 1,
+      "stations": 2,
+      "total_obs": 1601,
+      "first_obs": "2022-04-01 00:00:00",
+      "last_obs": "2026-12-16 00:00:00"
+    },
+    {
+      "state": "Arunachal Pradesh",
+      "cities": 1,
+      "stations": 2,
+      "total_obs": 1522,
+      "first_obs": "2021-03-01 00:00:00",
+      "last_obs": "2026-12-15 00:00:00"
+    },
+    {
+      "state": "Manipur",
+      "cities": 1,
+      "stations": 2,
+      "total_obs": 1128,
+      "first_obs": "2022-04-01 00:00:00",
+      "last_obs": "2026-12-01 00:00:00"
+    },
+    {
+      "state": "Andaman & Nicobar",
+      "cities": 1,
+      "stations": 2,
+      "total_obs": 195,
+      "first_obs": "2025-02-01 00:00:00",
+      "last_obs": "2026-11-01 00:00:00"
+    },
+    {
+      "state": "Ladakh",
+      "cities": 1,
+      "stations": 2,
+      "total_obs": 119,
+      "first_obs": "2026-08-01 00:00:00",
+      "last_obs": "2026-12-15 00:00:00"
+    }
+  ],
+  "city_coverage_top100": [
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "stations": 8,
+      "total_obs": 411384,
+      "first_obs": "2015-01-01 06:30:00",
+      "last_obs": "2026-12-17 21:30:00"
+    },
+    {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "stations": 4,
+      "total_obs": 356723,
+      "first_obs": "2015-03-31 06:30:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "stations": 4,
+      "total_obs": 300083,
+      "first_obs": "2015-05-02 00:00:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "stations": 4,
+      "total_obs": 294351,
+      "first_obs": "2015-03-23 19:30:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "stations": 4,
+      "total_obs": 273800,
+      "first_obs": "2015-01-01 06:30:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "stations": 6,
+      "total_obs": 261387,
+      "first_obs": "2015-03-20 17:30:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "stations": 4,
+      "total_obs": 254654,
+      "first_obs": "2015-11-27 00:00:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "city": "Patna",
+      "state": "Bihar",
+      "stations": 4,
+      "total_obs": 246417,
+      "first_obs": "2015-09-18 00:00:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "city": "Bulandshahr",
+      "state": "Uttar Pradesh",
+      "stations": 3,
+      "total_obs": 241354,
+      "first_obs": "2018-05-26 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "stations": 3,
+      "total_obs": 240751,
+      "first_obs": "2016-07-05 00:00:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "city": "Bhiwadi",
+      "state": "Rajasthan",
+      "stations": 3,
+      "total_obs": 235905,
+      "first_obs": "2017-10-16 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Chandrapur",
+      "state": "Maharashtra",
+      "stations": 3,
+      "total_obs": 234032,
+      "first_obs": "2015-08-20 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Asansol",
+      "state": "West Bengal",
+      "stations": 3,
+      "total_obs": 232570,
+      "first_obs": "2018-02-04 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Bagalkot",
+      "state": "Karnataka",
+      "stations": 3,
+      "total_obs": 220954,
+      "first_obs": "2020-01-03 12:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Chikkaballapur",
+      "state": "Karnataka",
+      "stations": 3,
+      "total_obs": 218016,
+      "first_obs": "2018-07-05 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Chandigarh",
+      "state": "Chandigarh",
+      "stations": 3,
+      "total_obs": 213066,
+      "first_obs": "2019-09-17 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Ankleshwar",
+      "state": "Gujarat",
+      "stations": 3,
+      "total_obs": 212519,
+      "first_obs": "2019-02-05 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Bathinda",
+      "state": "Punjab",
+      "stations": 3,
+      "total_obs": 211801,
+      "first_obs": "2018-06-08 00:00:00",
+      "last_obs": "2026-12-04 13:00:00"
+    },
+    {
+      "city": "Chikkamagaluru",
+      "state": "Karnataka",
+      "stations": 3,
+      "total_obs": 204894,
+      "first_obs": "2020-01-03 12:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Ballabgarh",
+      "state": "Haryana",
+      "stations": 3,
+      "total_obs": 204123,
+      "first_obs": "2019-01-29 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Chamarajanagar",
+      "state": "Karnataka",
+      "stations": 3,
+      "total_obs": 201786,
+      "first_obs": "2020-01-01 01:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Charkhi Dadri",
+      "state": "Haryana",
+      "stations": 3,
+      "total_obs": 201325,
+      "first_obs": "2020-03-03 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Bahadurgarh",
+      "state": "Haryana",
+      "stations": 3,
+      "total_obs": 198555,
+      "first_obs": "2019-01-07 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Bhiwani",
+      "state": "Haryana",
+      "stations": 3,
+      "total_obs": 198176,
+      "first_obs": "2019-01-09 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Brajrajnagar",
+      "state": "Odisha",
+      "stations": 3,
+      "total_obs": 187474,
+      "first_obs": "2018-02-15 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "stations": 3,
+      "total_obs": 184771,
+      "first_obs": "2019-09-23 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Agra",
+      "state": "Uttar Pradesh",
+      "stations": 3,
+      "total_obs": 179377,
+      "first_obs": "2015-05-01 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "stations": 4,
+      "total_obs": 173898,
+      "first_obs": "2015-08-20 00:00:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "city": "Aurangabad (Maharashtra)",
+      "state": "Maharashtra",
+      "stations": 3,
+      "total_obs": 170401,
+      "first_obs": "2016-09-07 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Bhagalpur",
+      "state": "Bihar",
+      "stations": 3,
+      "total_obs": 167334,
+      "first_obs": "2021-11-22 17:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Unknown",
+      "state": "Haryana",
+      "stations": 8,
+      "total_obs": 166651,
+      "first_obs": "2016-03-21 23:30:00",
+      "last_obs": "2026-12-17 15:00:00"
+    },
+    {
+      "city": "Bilaspur",
+      "state": "Chhattisgarh",
+      "stations": 3,
+      "total_obs": 166585,
+      "first_obs": "2021-09-22 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Baddi",
+      "state": "Himachal Pradesh",
+      "stations": 3,
+      "total_obs": 160604,
+      "first_obs": "2022-03-11 18:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Chhapra",
+      "state": "Bihar",
+      "stations": 3,
+      "total_obs": 150444,
+      "first_obs": "2021-07-26 12:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Araria",
+      "state": "Bihar",
+      "stations": 3,
+      "total_obs": 147038,
+      "first_obs": "2021-11-13 18:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Bhilai",
+      "state": "Chhattisgarh",
+      "stations": 3,
+      "total_obs": 146473,
+      "first_obs": "2021-11-16 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Bareilly",
+      "state": "Uttar Pradesh",
+      "stations": 3,
+      "total_obs": 143694,
+      "first_obs": "2022-05-25 10:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Arrah",
+      "state": "Bihar",
+      "stations": 3,
+      "total_obs": 143039,
+      "first_obs": "2021-11-13 18:00:00",
+      "last_obs": "2026-12-17 11:00:00"
+    },
+    {
+      "city": "Bihar Sharif",
+      "state": "Bihar",
+      "stations": 3,
+      "total_obs": 137698,
+      "first_obs": "2021-07-19 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Baripada",
+      "state": "Odisha",
+      "stations": 3,
+      "total_obs": 135737,
+      "first_obs": "2022-11-25 12:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Anantapur",
+      "state": "Andhra Pradesh",
+      "stations": 3,
+      "total_obs": 133843,
+      "first_obs": "2022-08-17 17:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Bharatpur",
+      "state": "Rajasthan",
+      "stations": 3,
+      "total_obs": 132555,
+      "first_obs": "2023-02-01 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Bettiah",
+      "state": "Bihar",
+      "stations": 3,
+      "total_obs": 132387,
+      "first_obs": "2021-07-17 17:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Baghpat",
+      "state": "Uttar Pradesh",
+      "stations": 3,
+      "total_obs": 131251,
+      "first_obs": "2018-08-02 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Bikaner",
+      "state": "Rajasthan",
+      "stations": 3,
+      "total_obs": 131217,
+      "first_obs": "2023-02-03 18:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Barmer",
+      "state": "Rajasthan",
+      "stations": 3,
+      "total_obs": 131017,
+      "first_obs": "2023-02-28 18:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Bileipada",
+      "state": "Odisha",
+      "stations": 3,
+      "total_obs": 129906,
+      "first_obs": "2022-11-25 12:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Banswara",
+      "state": "Rajasthan",
+      "stations": 3,
+      "total_obs": 128070,
+      "first_obs": "2023-02-28 17:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Bundi",
+      "state": "Rajasthan",
+      "stations": 3,
+      "total_obs": 125775,
+      "first_obs": "2023-04-26 17:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "stations": 2,
+      "total_obs": 124336,
+      "first_obs": "2015-05-01 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Baran",
+      "state": "Rajasthan",
+      "stations": 3,
+      "total_obs": 123708,
+      "first_obs": "2023-05-15 17:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Alwar",
+      "state": "Rajasthan",
+      "stations": 2,
+      "total_obs": 121539,
+      "first_obs": "2017-10-19 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Chhal",
+      "state": "Chhattisgarh",
+      "stations": 3,
+      "total_obs": 121518,
+      "first_obs": "2023-01-13 18:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Bhilwara",
+      "state": "Rajasthan",
+      "stations": 3,
+      "total_obs": 121217,
+      "first_obs": "2023-05-03 18:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Aurangabad (Bihar)",
+      "state": "Bihar",
+      "stations": 3,
+      "total_obs": 120398,
+      "first_obs": "2021-11-13 18:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Belapur",
+      "state": "Maharashtra",
+      "stations": 3,
+      "total_obs": 119916,
+      "first_obs": "2023-06-19 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Ajmer",
+      "state": "Rajasthan",
+      "stations": 2,
+      "total_obs": 119898,
+      "first_obs": "2017-10-26 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Amaravati",
+      "state": "Andhra Pradesh",
+      "stations": 2,
+      "total_obs": 119333,
+      "first_obs": "2017-12-01 00:00:00",
+      "last_obs": "2026-12-17 14:00:00"
+    },
+    {
+      "city": "Badlapur",
+      "state": "Maharashtra",
+      "stations": 3,
+      "total_obs": 118723,
+      "first_obs": "2023-06-16 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Byrnihat (Assam)",
+      "state": "Assam",
+      "stations": 3,
+      "total_obs": 117551,
+      "first_obs": "2022-12-22 11:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Bhiwandi",
+      "state": "Maharashtra",
+      "stations": 3,
+      "total_obs": 115608,
+      "first_obs": "2023-06-20 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Begusarai",
+      "state": "Bihar",
+      "stations": 3,
+      "total_obs": 114555,
+      "first_obs": "2022-04-04 17:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Balasore",
+      "state": "Odisha",
+      "stations": 3,
+      "total_obs": 108600,
+      "first_obs": "2023-10-23 20:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Barbil",
+      "state": "Odisha",
+      "stations": 3,
+      "total_obs": 108575,
+      "first_obs": "2023-10-25 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Angul",
+      "state": "Odisha",
+      "stations": 3,
+      "total_obs": 107962,
+      "first_obs": "2023-10-25 16:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "stations": 3,
+      "total_obs": 107905,
+      "first_obs": "2023-10-27 17:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Boisar",
+      "state": "Maharashtra",
+      "stations": 3,
+      "total_obs": 105655,
+      "first_obs": "2023-06-23 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Buxar",
+      "state": "Bihar",
+      "stations": 3,
+      "total_obs": 105349,
+      "first_obs": "2021-07-26 12:00:00",
+      "last_obs": "2026-12-17 15:00:00"
+    },
+    {
+      "city": "Belgaum",
+      "state": "Karnataka",
+      "stations": 3,
+      "total_obs": 104105,
+      "first_obs": "2022-08-03 17:00:00",
+      "last_obs": "2026-12-16 19:00:00"
+    },
+    {
+      "city": "Byasanagar",
+      "state": "Odisha",
+      "stations": 3,
+      "total_obs": 104004,
+      "first_obs": "2023-10-27 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Ambala",
+      "state": "Haryana",
+      "stations": 2,
+      "total_obs": 102773,
+      "first_obs": "2019-01-23 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Barrackpore",
+      "state": "West Bengal",
+      "stations": 3,
+      "total_obs": 102378,
+      "first_obs": "2023-12-01 19:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Agartala",
+      "state": "Tripura",
+      "stations": 2,
+      "total_obs": 96440,
+      "first_obs": "2020-11-08 19:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Aizawl",
+      "state": "Mizoram",
+      "stations": 2,
+      "total_obs": 87192,
+      "first_obs": "2020-03-11 09:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Ariyalur",
+      "state": "Tamil Nadu",
+      "stations": 3,
+      "total_obs": 86087,
+      "first_obs": "2022-12-20 16:00:00",
+      "last_obs": "2025-12-15 15:00:00"
+    },
+    {
+      "city": "Amritsar",
+      "state": "Punjab",
+      "stations": 2,
+      "total_obs": 78310,
+      "first_obs": "2017-03-07 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "stations": 2,
+      "total_obs": 63690,
+      "first_obs": "2023-05-31 16:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Akola",
+      "state": "Maharashtra",
+      "stations": 2,
+      "total_obs": 60830,
+      "first_obs": "2023-06-12 18:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Chengalpattu",
+      "state": "Tamil Nadu",
+      "stations": 3,
+      "total_obs": 54793,
+      "first_obs": "2022-08-08 12:00:00",
+      "last_obs": "2025-11-13 17:00:00"
+    },
+    {
+      "city": "Ahmednagar",
+      "state": "Maharashtra",
+      "stations": 2,
+      "total_obs": 54156,
+      "first_obs": "2023-06-06 16:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "stations": 3,
+      "total_obs": 37436,
+      "first_obs": "2016-03-21 23:30:00",
+      "last_obs": "2026-12-17 15:00:00"
+    },
+    {
+      "city": "Bhavnagar",
+      "state": "Gujarat",
+      "stations": 3,
+      "total_obs": 30660,
+      "first_obs": "2026-01-27 18:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Beed",
+      "state": "Maharashtra",
+      "stations": 3,
+      "total_obs": 25323,
+      "first_obs": "2026-03-09 18:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "stations": 3,
+      "total_obs": 23778,
+      "first_obs": "2016-03-21 23:30:00",
+      "last_obs": "2018-02-22 08:30:00"
+    },
+    {
+      "city": "Bidar",
+      "state": "Karnataka",
+      "stations": 3,
+      "total_obs": 23745,
+      "first_obs": "2021-01-01 14:00:00",
+      "last_obs": "2026-04-10 00:00:00"
+    },
+    {
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "stations": 3,
+      "total_obs": 18996,
+      "first_obs": "2016-03-21 23:30:00",
+      "last_obs": "2017-10-04 09:30:00"
+    },
+    {
+      "city": "Gaya",
+      "state": "Bihar",
+      "stations": 3,
+      "total_obs": 18689,
+      "first_obs": "2016-03-21 21:30:00",
+      "last_obs": "2018-02-22 07:30:00"
+    },
+    {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "stations": 3,
+      "total_obs": 14027,
+      "first_obs": "2017-02-19 02:00:00",
+      "last_obs": "2018-02-22 08:30:00"
+    },
+    {
+      "city": "Rohtak",
+      "state": "Haryana",
+      "stations": 3,
+      "total_obs": 13666,
+      "first_obs": "2016-09-15 17:30:00",
+      "last_obs": "2018-02-22 08:30:00"
+    },
+    {
+      "city": "Byrnihat (Meghalaya)",
+      "state": "Meghalaya",
+      "stations": 3,
+      "total_obs": 12147,
+      "first_obs": "2026-03-30 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Ambernath",
+      "state": "Maharashtra",
+      "stations": 2,
+      "total_obs": 11667,
+      "first_obs": "2026-03-10 11:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "city": "Baraut",
+      "state": "Uttar Pradesh",
+      "stations": 3,
+      "total_obs": 9924,
+      "first_obs": "2026-08-13 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "city": "Anpara",
+      "state": "Uttar Pradesh",
+      "stations": 3,
+      "total_obs": 5116,
+      "first_obs": "2026-10-09 15:00:00",
+      "last_obs": "2026-12-17 14:00:00"
+    },
+    {
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "stations": 2,
+      "total_obs": 4825,
+      "first_obs": "2015-05-01 00:00:00",
+      "last_obs": "2026-12-16 00:00:00"
+    },
+    {
+      "city": "Varanasi",
+      "state": "Uttar Pradesh",
+      "stations": 2,
+      "total_obs": 4770,
+      "first_obs": "2015-05-01 00:00:00",
+      "last_obs": "2026-12-16 00:00:00"
+    },
+    {
+      "city": "Gurugram",
+      "state": "Haryana",
+      "stations": 2,
+      "total_obs": 4475,
+      "first_obs": "2015-12-15 00:00:00",
+      "last_obs": "2026-12-16 00:00:00"
+    },
+    {
+      "city": "Muzaffarpur",
+      "state": "Bihar",
+      "stations": 2,
+      "total_obs": 4453,
+      "first_obs": "2015-09-29 00:00:00",
+      "last_obs": "2026-12-16 00:00:00"
+    },
+    {
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "stations": 2,
+      "total_obs": 4236,
+      "first_obs": "2016-05-19 00:00:00",
+      "last_obs": "2026-12-16 00:00:00"
+    },
+    {
+      "city": "Howrah",
+      "state": "West Bengal",
+      "stations": 2,
+      "total_obs": 4229,
+      "first_obs": "2016-07-05 00:00:00",
+      "last_obs": "2026-12-16 00:00:00"
+    },
+    {
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "stations": 2,
+      "total_obs": 4222,
+      "first_obs": "2017-05-04 00:00:00",
+      "last_obs": "2026-12-16 00:00:00"
+    }
+  ],
+  "station_coverage_top100": [
+    {
+      "station_master_id": 1,
+      "station_name": "Delhi (City Average)",
+      "state_name": "Delhi",
+      "city_name": "Delhi",
+      "total_obs": 143482,
+      "valid_obs": 143482,
+      "first_obs": "2015-01-01 06:30:00",
+      "last_obs": "2026-12-17 21:30:00"
+    },
+    {
+      "station_master_id": 2,
+      "station_name": "Mumbai (City Average)",
+      "state_name": "Maharashtra",
+      "city_name": "Mumbai",
+      "total_obs": 143286,
+      "valid_obs": 143286,
+      "first_obs": "2015-01-01 06:30:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "station_master_id": 8,
+      "station_name": "Hyderabad (City Average)",
+      "state_name": "Telangana",
+      "city_name": "Hyderabad",
+      "total_obs": 134984,
+      "valid_obs": 134984,
+      "first_obs": "2015-03-31 06:30:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "station_master_id": 5,
+      "station_name": "Bengaluru (City Average)",
+      "state_name": "Karnataka",
+      "city_name": "Bengaluru",
+      "total_obs": 134166,
+      "valid_obs": 134166,
+      "first_obs": "2015-03-20 17:30:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 4,
+      "station_name": "Chennai (City Average)",
+      "state_name": "Tamil Nadu",
+      "city_name": "Chennai",
+      "total_obs": 130468,
+      "valid_obs": 130468,
+      "first_obs": "2015-03-23 19:30:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 17,
+      "station_name": "Jaipur (City Average)",
+      "state_name": "Rajasthan",
+      "city_name": "Jaipur",
+      "total_obs": 125767,
+      "valid_obs": 125767,
+      "first_obs": "2015-11-27 00:00:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "station_master_id": 15,
+      "station_name": "Patna (City Average)",
+      "state_name": "Bihar",
+      "city_name": "Patna",
+      "total_obs": 125690,
+      "valid_obs": 125690,
+      "first_obs": "2015-09-18 00:00:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "station_master_id": 28,
+      "station_name": "Kolkata (City Average)",
+      "state_name": "West Bengal",
+      "city_name": "Kolkata",
+      "total_obs": 125616,
+      "valid_obs": 125616,
+      "first_obs": "2016-07-05 00:00:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "station_master_id": 108,
+      "station_name": "Chandigarh (City Average)",
+      "state_name": "Chandigarh",
+      "city_name": "Chandigarh",
+      "total_obs": 124062,
+      "valid_obs": 124062,
+      "first_obs": "2019-09-17 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 6,
+      "station_name": "Ahmedabad (City Average)",
+      "state_name": "Gujarat",
+      "city_name": "Ahmedabad",
+      "total_obs": 123582,
+      "valid_obs": 123582,
+      "first_obs": "2015-05-01 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 13,
+      "station_name": "Chandrapur (City Average)",
+      "state_name": "Maharashtra",
+      "city_name": "Chandrapur",
+      "total_obs": 123549,
+      "valid_obs": 123549,
+      "first_obs": "2015-08-20 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 110,
+      "station_name": "Bhopal (City Average)",
+      "state_name": "Madhya Pradesh",
+      "city_name": "Bhopal",
+      "total_obs": 123037,
+      "valid_obs": 123037,
+      "first_obs": "2019-09-23 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 66,
+      "station_name": "Bulandshahr (City Average)",
+      "state_name": "Uttar Pradesh",
+      "city_name": "Bulandshahr",
+      "total_obs": 121861,
+      "valid_obs": 121861,
+      "first_obs": "2018-05-26 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 11,
+      "station_name": "Lucknow (City Average)",
+      "state_name": "Uttar Pradesh",
+      "city_name": "Lucknow",
+      "total_obs": 121539,
+      "valid_obs": 121539,
+      "first_obs": "2015-05-02 00:00:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "station_master_id": 45,
+      "station_name": "Alwar (City Average)",
+      "state_name": "Rajasthan",
+      "city_name": "Alwar",
+      "total_obs": 120879,
+      "valid_obs": 120879,
+      "first_obs": "2017-10-19 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 44,
+      "station_name": "Bhiwadi (City Average)",
+      "state_name": "Rajasthan",
+      "city_name": "Bhiwadi",
+      "total_obs": 120466,
+      "valid_obs": 120466,
+      "first_obs": "2017-10-16 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 466,
+      "station_name": "Zoo Park, Hyderabad - TSPCB",
+      "state_name": "Telangana",
+      "city_name": "Hyderabad",
+      "total_obs": 120370,
+      "valid_obs": 120370,
+      "first_obs": "2016-03-21 23:30:00",
+      "last_obs": "2026-12-17 13:00:00"
+    },
+    {
+      "station_master_id": 48,
+      "station_name": "Ajmer (City Average)",
+      "state_name": "Rajasthan",
+      "city_name": "Ajmer",
+      "total_obs": 119240,
+      "valid_obs": 119240,
+      "first_obs": "2017-10-26 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 753,
+      "station_name": "Yamunapuram, Bulandshahr - UPPCB",
+      "state_name": "Uttar Pradesh",
+      "city_name": "Bulandshahr",
+      "total_obs": 118871,
+      "valid_obs": 118871,
+      "first_obs": "2020-01-01 01:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 53,
+      "station_name": "Amaravati (City Average)",
+      "state_name": "Andhra Pradesh",
+      "city_name": "Amaravati",
+      "total_obs": 118683,
+      "valid_obs": 118683,
+      "first_obs": "2017-12-01 00:00:00",
+      "last_obs": "2026-12-17 14:00:00"
+    },
+    {
+      "station_master_id": 56,
+      "station_name": "Asansol (City Average)",
+      "state_name": "West Bengal",
+      "city_name": "Asansol",
+      "total_obs": 117936,
+      "valid_obs": 117936,
+      "first_obs": "2018-02-04 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 782,
+      "station_name": "Adarsh Nagar, Jaipur - RSPCB",
+      "state_name": "Rajasthan",
+      "city_name": "Jaipur",
+      "total_obs": 117034,
+      "valid_obs": 117034,
+      "first_obs": "2020-01-01 06:30:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "station_master_id": 14,
+      "station_name": "Pune (City Average)",
+      "state_name": "Maharashtra",
+      "city_name": "Pune",
+      "total_obs": 116582,
+      "valid_obs": 116582,
+      "first_obs": "2015-08-20 00:00:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "station_master_id": 780,
+      "station_name": "Alipur, Delhi - DPCC",
+      "state_name": "Delhi",
+      "city_name": "Delhi",
+      "total_obs": 116497,
+      "valid_obs": 116497,
+      "first_obs": "2020-01-01 06:30:00",
+      "last_obs": "2026-12-17 21:30:00"
+    },
+    {
+      "station_master_id": 737,
+      "station_name": "RIICO Ind. Area III, Bhiwadi - RSPCB",
+      "state_name": "Rajasthan",
+      "city_name": "Bhiwadi",
+      "total_obs": 114781,
+      "valid_obs": 114781,
+      "first_obs": "2020-01-01 01:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 783,
+      "station_name": "Ballygunge, Kolkata - WBPCB",
+      "state_name": "West Bengal",
+      "city_name": "Kolkata",
+      "total_obs": 114404,
+      "valid_obs": 114404,
+      "first_obs": "2020-01-01 06:30:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "station_master_id": 693,
+      "station_name": "Asansol Court Area, Asansol - WBPCB",
+      "state_name": "West Bengal",
+      "city_name": "Asansol",
+      "total_obs": 113992,
+      "valid_obs": 113992,
+      "first_obs": "2020-01-01 01:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 32,
+      "station_name": "Aurangabad (Maharashtra) (City Average)",
+      "state_name": "Maharashtra",
+      "city_name": "Aurangabad (Maharashtra)",
+      "total_obs": 113575,
+      "valid_obs": 113575,
+      "first_obs": "2016-09-07 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 3,
+      "station_name": "Agra (City Average)",
+      "state_name": "Uttar Pradesh",
+      "city_name": "Agra",
+      "total_obs": 112968,
+      "valid_obs": 112968,
+      "first_obs": "2015-05-01 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 123,
+      "station_name": "Bagalkot (City Average)",
+      "state_name": "Karnataka",
+      "city_name": "Bagalkot",
+      "total_obs": 111287,
+      "valid_obs": 111287,
+      "first_obs": "2020-01-03 12:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 70,
+      "station_name": "Chikkaballapur (City Average)",
+      "state_name": "Karnataka",
+      "city_name": "Chikkaballapur",
+      "total_obs": 110051,
+      "valid_obs": 110051,
+      "first_obs": "2018-07-05 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 766,
+      "station_name": "Chauhan Colony, Chandrapur - MPCB",
+      "state_name": "Maharashtra",
+      "city_name": "Chandrapur",
+      "total_obs": 109650,
+      "valid_obs": 109650,
+      "first_obs": "2020-01-01 01:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 701,
+      "station_name": "Vidayagiri, Bagalkot - KSPCB",
+      "state_name": "Karnataka",
+      "city_name": "Bagalkot",
+      "total_obs": 109177,
+      "valid_obs": 109177,
+      "first_obs": "2020-01-03 12:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 776,
+      "station_name": "Chikkaballapur Rural, Chikkaballapur - KSPCB",
+      "state_name": "Karnataka",
+      "city_name": "Chikkaballapur",
+      "total_obs": 107359,
+      "valid_obs": 107359,
+      "first_obs": "2020-01-06 15:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 92,
+      "station_name": "Ankleshwar (City Average)",
+      "state_name": "Gujarat",
+      "city_name": "Ankleshwar",
+      "total_obs": 107194,
+      "valid_obs": 107194,
+      "first_obs": "2019-02-05 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 68,
+      "station_name": "Bathinda (City Average)",
+      "state_name": "Punjab",
+      "city_name": "Bathinda",
+      "total_obs": 106991,
+      "valid_obs": 106991,
+      "first_obs": "2018-06-08 00:00:00",
+      "last_obs": "2026-12-04 13:00:00"
+    },
+    {
+      "station_master_id": 786,
+      "station_name": "DRM Office Danapur, Patna - BSPCB",
+      "state_name": "Bihar",
+      "city_name": "Patna",
+      "total_obs": 106915,
+      "valid_obs": 106915,
+      "first_obs": "2020-02-27 21:30:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "station_master_id": 688,
+      "station_name": "GIDC, Ankleshwar - GPCB",
+      "state_name": "Gujarat",
+      "city_name": "Ankleshwar",
+      "total_obs": 104755,
+      "valid_obs": 104755,
+      "first_obs": "2020-01-06 17:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 719,
+      "station_name": "Hardev Nagar, Bathinda - PPCB",
+      "state_name": "Punjab",
+      "city_name": "Bathinda",
+      "total_obs": 104295,
+      "valid_obs": 104295,
+      "first_obs": "2020-01-01 01:00:00",
+      "last_obs": "2026-12-04 13:00:00"
+    },
+    {
+      "station_master_id": 117,
+      "station_name": "Chikkamagaluru (City Average)",
+      "state_name": "Karnataka",
+      "city_name": "Chikkamagaluru",
+      "total_obs": 103208,
+      "valid_obs": 103208,
+      "first_obs": "2020-01-03 12:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 91,
+      "station_name": "Ballabgarh (City Average)",
+      "state_name": "Haryana",
+      "city_name": "Ballabgarh",
+      "total_obs": 103008,
+      "valid_obs": 103008,
+      "first_obs": "2019-01-29 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 71,
+      "station_name": "Baghpat (City Average)",
+      "state_name": "Uttar Pradesh",
+      "city_name": "Baghpat",
+      "total_obs": 102934,
+      "valid_obs": 102934,
+      "first_obs": "2018-08-02 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 87,
+      "station_name": "Ambala (City Average)",
+      "state_name": "Haryana",
+      "city_name": "Ambala",
+      "total_obs": 102241,
+      "valid_obs": 102241,
+      "first_obs": "2019-01-23 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 136,
+      "station_name": "Chamarajanagar (City Average)",
+      "state_name": "Karnataka",
+      "city_name": "Chamarajanagar",
+      "total_obs": 101669,
+      "valid_obs": 101669,
+      "first_obs": "2020-01-01 01:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 129,
+      "station_name": "Charkhi Dadri (City Average)",
+      "state_name": "Haryana",
+      "city_name": "Charkhi Dadri",
+      "total_obs": 101445,
+      "valid_obs": 101445,
+      "first_obs": "2020-03-03 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 778,
+      "station_name": "Kalyana Nagara, Chikkamagaluru - KSPCB",
+      "state_name": "Karnataka",
+      "city_name": "Chikkamagaluru",
+      "total_obs": 101182,
+      "valid_obs": 101182,
+      "first_obs": "2020-01-03 12:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 706,
+      "station_name": "Nathu Colony, Ballabgarh - HSPCB",
+      "state_name": "Haryana",
+      "city_name": "Ballabgarh",
+      "total_obs": 100593,
+      "valid_obs": 100593,
+      "first_obs": "2020-01-01 01:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 781,
+      "station_name": "Bollaram Industrial Area, Hyderabad - TSPCB",
+      "state_name": "Telangana",
+      "city_name": "Hyderabad",
+      "total_obs": 100521,
+      "valid_obs": 100521,
+      "first_obs": "2020-01-01 06:30:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "station_master_id": 77,
+      "station_name": "Bahadurgarh (City Average)",
+      "state_name": "Haryana",
+      "city_name": "Bahadurgarh",
+      "total_obs": 100220,
+      "valid_obs": 100220,
+      "first_obs": "2019-01-07 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 80,
+      "station_name": "Bhiwani (City Average)",
+      "state_name": "Haryana",
+      "city_name": "Bhiwani",
+      "total_obs": 100017,
+      "valid_obs": 100017,
+      "first_obs": "2019-01-09 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 762,
+      "station_name": "Urban, Chamarajanagar - KSPCB",
+      "state_name": "Karnataka",
+      "city_name": "Chamarajanagar",
+      "total_obs": 99637,
+      "valid_obs": 99637,
+      "first_obs": "2020-01-01 01:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 768,
+      "station_name": "Mini Secretariat, Charkhi Dadri - HSPCB",
+      "state_name": "Haryana",
+      "city_name": "Charkhi Dadri",
+      "total_obs": 99418,
+      "valid_obs": 99418,
+      "first_obs": "2020-03-03 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 727,
+      "station_name": "BTM Layout, Bengaluru - CPCB",
+      "state_name": "Karnataka",
+      "city_name": "Bengaluru",
+      "total_obs": 99066,
+      "valid_obs": 99066,
+      "first_obs": "2020-01-01 01:00:00",
+      "last_obs": "2026-12-17 15:00:00"
+    },
+    {
+      "station_master_id": 703,
+      "station_name": "Arya Nagar, Bahadurgarh - HSPCB",
+      "state_name": "Haryana",
+      "city_name": "Bahadurgarh",
+      "total_obs": 97801,
+      "valid_obs": 97801,
+      "first_obs": "2020-01-01 01:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 740,
+      "station_name": "H.B. Colony, Bhiwani - HSPCB",
+      "state_name": "Haryana",
+      "city_name": "Bhiwani",
+      "total_obs": 97617,
+      "valid_obs": 97617,
+      "first_obs": "2020-01-01 01:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 132,
+      "station_name": "Agartala (City Average)",
+      "state_name": "Tripura",
+      "city_name": "Agartala",
+      "total_obs": 95996,
+      "valid_obs": 95996,
+      "first_obs": "2020-11-08 19:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 63,
+      "station_name": "Brajrajnagar (City Average)",
+      "state_name": "Odisha",
+      "city_name": "Brajrajnagar",
+      "total_obs": 94576,
+      "valid_obs": 94576,
+      "first_obs": "2018-02-15 00:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 751,
+      "station_name": "GM Office, Brajrajnagar - OSPCB",
+      "state_name": "Odisha",
+      "city_name": "Brajrajnagar",
+      "total_obs": 92257,
+      "valid_obs": 92257,
+      "first_obs": "2020-01-01 01:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 784,
+      "station_name": "B R Ambedkar University, Lucknow - UPPCB",
+      "state_name": "Uttar Pradesh",
+      "city_name": "Lucknow",
+      "total_obs": 90838,
+      "valid_obs": 90838,
+      "first_obs": "2021-06-02 21:30:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "station_master_id": 764,
+      "station_name": "Sector 22, Chandigarh - CPCC",
+      "state_name": "Chandigarh",
+      "city_name": "Chandigarh",
+      "total_obs": 88470,
+      "valid_obs": 88470,
+      "first_obs": "2021-08-06 18:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 162,
+      "station_name": "Bhagalpur (City Average)",
+      "state_name": "Bihar",
+      "city_name": "Bhagalpur",
+      "total_obs": 88168,
+      "valid_obs": 88168,
+      "first_obs": "2021-11-22 17:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 541,
+      "station_name": "Talkatora District Industries Center, Lucknow - CPCB",
+      "state_name": "Uttar Pradesh",
+      "city_name": "Lucknow",
+      "total_obs": 86913,
+      "valid_obs": 86805,
+      "first_obs": "2017-02-19 02:00:00",
+      "last_obs": "2026-12-17 13:00:00"
+    },
+    {
+      "station_master_id": 128,
+      "station_name": "Aizawl (City Average)",
+      "state_name": "Mizoram",
+      "city_name": "Aizawl",
+      "total_obs": 86706,
+      "valid_obs": 86706,
+      "first_obs": "2020-03-11 09:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 771,
+      "station_name": "Alandur Bus Depot, Chennai - CPCB",
+      "state_name": "Tamil Nadu",
+      "city_name": "Chennai",
+      "total_obs": 84119,
+      "valid_obs": 84119,
+      "first_obs": "2020-01-01 01:00:00",
+      "last_obs": "2025-12-02 17:00:00"
+    },
+    {
+      "station_master_id": 158,
+      "station_name": "Bilaspur (City Average)",
+      "state_name": "Chhattisgarh",
+      "city_name": "Bilaspur",
+      "total_obs": 83950,
+      "valid_obs": 83950,
+      "first_obs": "2021-09-22 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 747,
+      "station_name": "Mangala, Bilaspur - NTPC",
+      "state_name": "Chhattisgarh",
+      "city_name": "Bilaspur",
+      "total_obs": 82316,
+      "valid_obs": 82316,
+      "first_obs": "2021-09-22 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 175,
+      "station_name": "Baddi (City Average)",
+      "state_name": "Himachal Pradesh",
+      "city_name": "Baddi",
+      "total_obs": 80962,
+      "valid_obs": 80962,
+      "first_obs": "2022-03-11 18:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 697,
+      "station_name": "HIMUDA Complex Phase-1, Baddi - HPPCB",
+      "state_name": "Himachal Pradesh",
+      "city_name": "Baddi",
+      "total_obs": 79294,
+      "valid_obs": 79294,
+      "first_obs": "2022-03-11 18:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 434,
+      "station_name": "Manali, Chennai - CPCB",
+      "state_name": "Tamil Nadu",
+      "city_name": "Chennai",
+      "total_obs": 78956,
+      "valid_obs": 78631,
+      "first_obs": "2017-02-19 02:00:00",
+      "last_obs": "2026-12-17 13:00:00"
+    },
+    {
+      "station_master_id": 161,
+      "station_name": "Bhilai (City Average)",
+      "state_name": "Chhattisgarh",
+      "city_name": "Bhilai",
+      "total_obs": 78854,
+      "valid_obs": 78854,
+      "first_obs": "2021-11-16 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 730,
+      "station_name": "DM Office_Kachari Chowk, Bhagalpur - BSPCB",
+      "state_name": "Bihar",
+      "city_name": "Bhagalpur",
+      "total_obs": 78794,
+      "valid_obs": 78794,
+      "first_obs": "2021-11-22 17:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 183,
+      "station_name": "Bareilly (City Average)",
+      "state_name": "Uttar Pradesh",
+      "city_name": "Bareilly",
+      "total_obs": 78611,
+      "valid_obs": 78611,
+      "first_obs": "2022-05-25 10:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 34,
+      "station_name": "Amritsar (City Average)",
+      "state_name": "Punjab",
+      "city_name": "Amritsar",
+      "total_obs": 77604,
+      "valid_obs": 77604,
+      "first_obs": "2017-03-07 00:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 163,
+      "station_name": "Chhapra (City Average)",
+      "state_name": "Bihar",
+      "city_name": "Chhapra",
+      "total_obs": 75777,
+      "valid_obs": 75777,
+      "first_obs": "2021-07-26 12:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 774,
+      "station_name": "Darshan Nagar, Chhapra - BSPCB",
+      "state_name": "Bihar",
+      "city_name": "Chhapra",
+      "total_obs": 74286,
+      "valid_obs": 74286,
+      "first_obs": "2021-07-26 12:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 171,
+      "station_name": "Araria (City Average)",
+      "state_name": "Bihar",
+      "city_name": "Araria",
+      "total_obs": 74064,
+      "valid_obs": 74064,
+      "first_obs": "2021-11-13 18:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 690,
+      "station_name": "Kharahiya Basti, Araria - BSPCB",
+      "state_name": "Bihar",
+      "city_name": "Araria",
+      "total_obs": 72605,
+      "valid_obs": 72605,
+      "first_obs": "2021-11-13 18:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 172,
+      "station_name": "Arrah (City Average)",
+      "state_name": "Bihar",
+      "city_name": "Arrah",
+      "total_obs": 72045,
+      "valid_obs": 72045,
+      "first_obs": "2021-11-13 18:00:00",
+      "last_obs": "2026-12-17 11:00:00"
+    },
+    {
+      "station_master_id": 692,
+      "station_name": "New DM Office, Arrah - BSPCB",
+      "state_name": "Bihar",
+      "city_name": "Arrah",
+      "total_obs": 70627,
+      "valid_obs": 70627,
+      "first_obs": "2021-11-13 18:00:00",
+      "last_obs": "2026-12-17 11:00:00"
+    },
+    {
+      "station_master_id": 156,
+      "station_name": "Bihar Sharif (City Average)",
+      "state_name": "Bihar",
+      "city_name": "Bihar Sharif",
+      "total_obs": 69321,
+      "valid_obs": 69321,
+      "first_obs": "2021-07-19 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 203,
+      "station_name": "Baripada (City Average)",
+      "state_name": "Odisha",
+      "city_name": "Baripada",
+      "total_obs": 68397,
+      "valid_obs": 68397,
+      "first_obs": "2022-11-25 12:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 744,
+      "station_name": "D M Colony, Bihar Sharif - BSPCB",
+      "state_name": "Bihar",
+      "city_name": "Bihar Sharif",
+      "total_obs": 67998,
+      "valid_obs": 67998,
+      "first_obs": "2021-07-19 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 189,
+      "station_name": "Anantapur (City Average)",
+      "state_name": "Andhra Pradesh",
+      "city_name": "Anantapur",
+      "total_obs": 67421,
+      "valid_obs": 67421,
+      "first_obs": "2022-08-17 17:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 785,
+      "station_name": "Bandra Kurla Complex, Mumbai - IITM",
+      "state_name": "Maharashtra",
+      "city_name": "Mumbai",
+      "total_obs": 67331,
+      "valid_obs": 67331,
+      "first_obs": "2020-11-10 18:30:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "station_master_id": 734,
+      "station_name": "32Bungalows, Bhilai - CECB",
+      "state_name": "Chhattisgarh",
+      "city_name": "Bhilai",
+      "total_obs": 67269,
+      "valid_obs": 67269,
+      "first_obs": "2022-10-21 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 715,
+      "station_name": "Meher Colony, Baripada - OSPCB",
+      "state_name": "Odisha",
+      "city_name": "Baripada",
+      "total_obs": 67041,
+      "valid_obs": 67041,
+      "first_obs": "2022-11-25 12:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 214,
+      "station_name": "Bharatpur (City Average)",
+      "state_name": "Rajasthan",
+      "city_name": "Bharatpur",
+      "total_obs": 66822,
+      "valid_obs": 66822,
+      "first_obs": "2023-02-01 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 152,
+      "station_name": "Bettiah (City Average)",
+      "state_name": "Bihar",
+      "city_name": "Bettiah",
+      "total_obs": 66676,
+      "valid_obs": 66676,
+      "first_obs": "2021-07-17 17:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 220,
+      "station_name": "Bikaner (City Average)",
+      "state_name": "Rajasthan",
+      "city_name": "Bikaner",
+      "total_obs": 66118,
+      "valid_obs": 66118,
+      "first_obs": "2023-02-03 18:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 686,
+      "station_name": "Gulzarpet, Anantapur - APPCB",
+      "state_name": "Andhra Pradesh",
+      "city_name": "Anantapur",
+      "total_obs": 66104,
+      "valid_obs": 66104,
+      "first_obs": "2022-08-17 17:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 219,
+      "station_name": "Barmer (City Average)",
+      "state_name": "Rajasthan",
+      "city_name": "Barmer",
+      "total_obs": 66037,
+      "valid_obs": 66037,
+      "first_obs": "2023-02-28 18:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 777,
+      "station_name": "Sanjay Palace, Agra - UPPCB",
+      "state_name": "Uttar Pradesh",
+      "city_name": "Agra",
+      "total_obs": 65636,
+      "valid_obs": 65629,
+      "first_obs": "2016-03-22 05:00:00",
+      "last_obs": "2026-12-17 15:00:00"
+    },
+    {
+      "station_master_id": 731,
+      "station_name": "Krishna Nagar, Bharatpur - RSPCB",
+      "state_name": "Rajasthan",
+      "city_name": "Bharatpur",
+      "total_obs": 65451,
+      "valid_obs": 65451,
+      "first_obs": "2023-02-01 16:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 204,
+      "station_name": "Bileipada (City Average)",
+      "state_name": "Odisha",
+      "city_name": "Bileipada",
+      "total_obs": 65436,
+      "valid_obs": 65436,
+      "first_obs": "2022-11-25 12:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 728,
+      "station_name": "Kamalnath Nagar, Bettiah - BSPCB",
+      "state_name": "Bihar",
+      "city_name": "Bettiah",
+      "total_obs": 65327,
+      "valid_obs": 65327,
+      "first_obs": "2021-07-17 17:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 746,
+      "station_name": "MM Ground, Bikaner - RSPCB",
+      "state_name": "Rajasthan",
+      "city_name": "Bikaner",
+      "total_obs": 64817,
+      "valid_obs": 64817,
+      "first_obs": "2023-02-03 18:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 714,
+      "station_name": "Civil Lines, Bareilly - UPPCB",
+      "state_name": "Uttar Pradesh",
+      "city_name": "Bareilly",
+      "total_obs": 64747,
+      "valid_obs": 64747,
+      "first_obs": "2022-08-10 12:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 717,
+      "station_name": "Railway Colony, Barmer - RSPCB",
+      "state_name": "Rajasthan",
+      "city_name": "Barmer",
+      "total_obs": 64698,
+      "valid_obs": 64698,
+      "first_obs": "2023-02-28 18:00:00",
+      "last_obs": "2026-12-17 16:00:00"
+    },
+    {
+      "station_master_id": 242,
+      "station_name": "Banswara (City Average)",
+      "state_name": "Rajasthan",
+      "city_name": "Banswara",
+      "total_obs": 64545,
+      "valid_obs": 64545,
+      "first_obs": "2023-02-28 17:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    },
+    {
+      "station_master_id": 748,
+      "station_name": "Tata Township, Bileipada - OSPCB",
+      "state_name": "Odisha",
+      "city_name": "Bileipada",
+      "total_obs": 64170,
+      "valid_obs": 64170,
+      "first_obs": "2022-11-25 12:00:00",
+      "last_obs": "2026-12-17 17:00:00"
+    }
+  ],
+  "pollutant_coverage": [
+    {
+      "pollutant_code": "pm2.5",
+      "total": 6755689,
+      "stations": 529,
+      "first_obs": "2015-01-01 00:00:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "pollutant_code": "pm10",
+      "total": 6103864,
+      "stations": 502,
+      "first_obs": "2015-01-01 00:00:00",
+      "last_obs": "2026-12-17 22:30:00"
+    },
+    {
+      "pollutant_code": "aqi",
+      "total": 557110,
+      "stations": 341,
+      "first_obs": "2015-05-01 00:00:00",
+      "last_obs": "2026-12-16 00:00:00"
+    },
+    {
+      "pollutant_code": "so2",
+      "total": 21263,
+      "stations": 334,
+      "first_obs": "2015-01-01 00:00:00",
+      "last_obs": "2026-12-01 00:00:00"
+    },
+    {
+      "pollutant_code": "no2",
+      "total": 21133,
+      "stations": 333,
+      "first_obs": "2015-01-01 00:00:00",
+      "last_obs": "2026-12-01 00:00:00"
+    },
+    {
+      "pollutant_code": "co",
+      "total": 21002,
+      "stations": 334,
+      "first_obs": "2015-01-01 00:00:00",
+      "last_obs": "2026-12-01 00:00:00"
+    },
+    {
+      "pollutant_code": "ozone",
+      "total": 20266,
+      "stations": 330,
+      "first_obs": "2015-01-01 00:00:00",
+      "last_obs": "2026-12-01 00:00:00"
+    }
+  ],
+  "source_coverage": [
+    {
+      "source_name": "AQMSAT_INDIA_AQ_PORTAL",
+      "display_name": "India Air Quality Portal (airquality.aqmsat.com)",
+      "total_obs": 10884709
+    },
+    {
+      "source_name": "INDIA_AQ_PORTAL",
+      "display_name": "India Air Quality Portal (AQMSat)",
+      "total_obs": 1711401
+    },
+    {
+      "source_name": "OPENAQ_API_V3",
+      "display_name": "OpenAQ API v3 (Public Archive)",
+      "total_obs": 904217
+    }
+  ],
+  "job_history_summary": [
+    {
+      "job_type": "daily_aqi",
+      "status": "success",
+      "job_count": 354,
+      "new_records": 557110,
+      "duplicate_records": 53203
+    },
+    {
+      "job_type": "hourly",
+      "status": "failed",
+      "job_count": 14,
+      "new_records": 0,
+      "duplicate_records": 0
+    },
+    {
+      "job_type": "hourly",
+      "status": "success",
+      "job_count": 332,
+      "new_records": 11913700,
+      "duplicate_records": 0
+    },
+    {
+      "job_type": "monthly_avg",
+      "status": "success",
+      "job_count": 2035,
+      "new_records": 125300,
+      "duplicate_records": 4219
+    },
+    {
+      "job_type": "openaq_nationwide",
+      "status": "partial",
+      "job_count": 1,
+      "new_records": 485228,
+      "duplicate_records": 0
+    },
+    {
+      "job_type": "openaq_sample_5cities",
+      "status": "running",
+      "job_count": 3,
+      "new_records": 0,
+      "duplicate_records": 0
+    },
+    {
+      "job_type": "openaq_sample_5cities",
+      "status": "success",
+      "job_count": 1,
+      "new_records": 3964,
+      "duplicate_records": 0
+    }
+  ],
+  "failed_downloads": [
+    {
+      "id": 2620,
+      "job_type": "hourly",
+      "city_filter": "Bidar",
+      "station_filter": "Naubad, Bidar - KSPCB",
+      "error_message": "6 chunk(s) failed",
+      "started_at": "2026-12-17 12:05:22"
+    },
+    {
+      "id": 2618,
+      "job_type": "hourly",
+      "city_filter": "Bidar",
+      "station_filter": "City Average",
+      "error_message": "6 chunk(s) failed",
+      "started_at": "2026-12-17 12:05:12"
+    },
+    {
+      "id": 2482,
+      "job_type": "openaq_nationwide",
+      "city_filter": null,
+      "station_filter": "ALL_INDIA",
+      "error_message": "2 failed chunks",
+      "started_at": "2026-12-17 11:47:12"
+    },
+    {
+      "id": 2403,
+      "job_type": "hourly",
+      "city_filter": "Ariyalur",
+      "station_filter": "City Average",
+      "error_message": "",
+      "started_at": "2026-12-17 11:40:03"
+    },
+    {
+      "id": 2402,
+      "job_type": "hourly",
+      "city_filter": "Ariyalur",
+      "station_filter": "City Average",
+      "error_message": "",
+      "started_at": "2026-12-17 11:40:00"
+    },
+    {
+      "id": 2401,
+      "job_type": "hourly",
+      "city_filter": "Araria",
+      "station_filter": "City Average",
+      "error_message": "",
+      "started_at": "2026-12-17 11:39:56"
+    },
+    {
+      "id": 2400,
+      "job_type": "hourly",
+      "city_filter": "Araria",
+      "station_filter": "City Average",
+      "error_message": "",
+      "started_at": "2026-12-17 11:39:53"
+    },
+    {
+      "id": 2399,
+      "job_type": "hourly",
+      "city_filter": "Anpara",
+      "station_filter": "City Average",
+      "error_message": "",
+      "started_at": "2026-12-17 11:39:49"
+    },
+    {
+      "id": 2398,
+      "job_type": "hourly",
+      "city_filter": "Anpara",
+      "station_filter": "City Average",
+      "error_message": "",
+      "started_at": "2026-12-17 11:39:45"
+    },
+    {
+      "id": 2397,
+      "job_type": "hourly",
+      "city_filter": "Ankleshwar",
+      "station_filter": "City Average",
+      "error_message": "",
+      "started_at": "2026-12-17 11:39:42"
+    },
+    {
+      "id": 2396,
+      "job_type": "hourly",
+      "city_filter": "Ankleshwar",
+      "station_filter": "City Average",
+      "error_message": "",
+      "started_at": "2026-12-17 11:39:38"
+    },
+    {
+      "id": 2395,
+      "job_type": "hourly",
+      "city_filter": "Angul",
+      "station_filter": "City Average",
+      "error_message": "",
+      "started_at": "2026-12-17 11:39:34"
+    },
+    {
+      "id": 2394,
+      "job_type": "hourly",
+      "city_filter": "Angul",
+      "station_filter": "City Average",
+      "error_message": "",
+      "started_at": "2026-12-17 11:39:31"
+    },
+    {
+      "id": 2393,
+      "job_type": "hourly",
+      "city_filter": "Anantapur",
+      "station_filter": "City Average",
+      "error_message": "",
+      "started_at": "2026-12-17 11:39:27"
+    },
+    {
+      "id": 2392,
+      "job_type": "hourly",
+      "city_filter": "Anantapur",
+      "station_filter": "City Average",
+      "error_message": "",
+      "started_at": "2026-12-17 11:39:24"
+    }
+  ],
+  "quality": {
+    "flagged_by_source": 933,
+    "suspect_negative": 548,
+    "valid": 13498846
+  }
+}

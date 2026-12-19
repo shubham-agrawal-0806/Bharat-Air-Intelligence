@@ -1,0 +1,2734 @@
+{
+  "started_at": "2026-12-17 10:03:04",
+  "total_cities": 342,
+  "processed": 341,
+  "total_new_aqi": 536579,
+  "total_dup_aqi": 0,
+  "failed": 1,
+  "results": [
+    {
+      "city": "Agra",
+      "status": "skipped_resumed",
+      "new": 0,
+      "dup": 0
+    },
+    {
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "status": "success",
+      "new": 3613,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Chennai",
+      "status": "skipped_resumed",
+      "new": 0,
+      "dup": 0
+    },
+    {
+      "city": "Delhi",
+      "status": "skipped_resumed",
+      "new": 0,
+      "dup": 0
+    },
+    {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "status": "success",
+      "new": 3819,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "status": "success",
+      "new": 4211,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 4057,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Varanasi",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 3943,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bengaluru",
+      "status": "skipped_resumed",
+      "new": 0,
+      "dup": 0
+    },
+    {
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 4133,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 4038,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Chandrapur",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 3917,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Mumbai",
+      "status": "skipped_resumed",
+      "new": 0,
+      "dup": 0
+    },
+    {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 3798,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Patna",
+      "state": "Bihar",
+      "status": "success",
+      "new": 3670,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Muzaffarpur",
+      "state": "Bihar",
+      "status": "success",
+      "new": 3706,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 3800,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 3816,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Gurugram",
+      "state": "Haryana",
+      "status": "success",
+      "new": 3706,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Panchkula",
+      "state": "Haryana",
+      "status": "success",
+      "new": 3222,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Gaya",
+      "state": "Bihar",
+      "status": "success",
+      "new": 3552,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Haldia",
+      "state": "West Bengal",
+      "status": "success",
+      "new": 3117,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 3382,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Rohtak",
+      "state": "Haryana",
+      "status": "success",
+      "new": 3162,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 3360,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 3492,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Howrah",
+      "state": "West Bengal",
+      "status": "success",
+      "new": 3503,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "status": "success",
+      "new": 3590,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Tirupati",
+      "state": "Andhra Pradesh",
+      "status": "success",
+      "new": 3377,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "status": "success",
+      "new": 3469,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Thane",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 3184,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Aurangabad (Maharashtra)",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 3271,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Durgapur",
+      "state": "West Bengal",
+      "status": "success",
+      "new": 2738,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Amritsar",
+      "state": "Punjab",
+      "status": "success",
+      "new": 3276,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Mandi Gobindgarh",
+      "state": "Punjab",
+      "status": "success",
+      "new": 3160,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ludhiana",
+      "state": "Punjab",
+      "status": "success",
+      "new": 3334,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ghaziabad",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 3498,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "status": "success",
+      "new": 1938,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 3486,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Jorapokhar",
+      "state": "Jharkhand",
+      "status": "success",
+      "new": 1298,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "status": "success",
+      "new": 3375,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Rajamahendravaram",
+      "state": "Andhra Pradesh",
+      "status": "success",
+      "new": 3242,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Moradabad",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 2989,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bhiwadi",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 3136,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Alwar",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 3169,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kota",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 3252,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Pali",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 3163,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ajmer",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 3170,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 3206,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Dewas",
+      "state": "Madhya Pradesh",
+      "status": "success",
+      "new": 3122,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Pithampur",
+      "state": "Madhya Pradesh",
+      "status": "success",
+      "new": 3253,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ujjain",
+      "state": "Madhya Pradesh",
+      "status": "success",
+      "new": 2846,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Amaravati",
+      "state": "Andhra Pradesh",
+      "status": "success",
+      "new": 3043,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Singrauli",
+      "state": "Madhya Pradesh",
+      "status": "success",
+      "new": 2892,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Mandideep",
+      "state": "Madhya Pradesh",
+      "status": "success",
+      "new": 3097,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Asansol",
+      "state": "West Bengal",
+      "status": "success",
+      "new": 3017,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Jharsuguda",
+      "state": "Unknown",
+      "status": "success",
+      "new": 1,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Satna",
+      "state": "Madhya Pradesh",
+      "status": "success",
+      "new": 2934,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Jalandhar",
+      "state": "Punjab",
+      "status": "success",
+      "new": 3159,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Patiala",
+      "state": "Punjab",
+      "status": "success",
+      "new": 3147,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Siliguri",
+      "state": "West Bengal",
+      "status": "success",
+      "new": 2935,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Talcher",
+      "state": "Odisha",
+      "status": "success",
+      "new": 2591,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Brajrajnagar",
+      "state": "Odisha",
+      "status": "success",
+      "new": 2319,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Khanna",
+      "state": "Punjab",
+      "status": "success",
+      "new": 3052,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Rupnagar",
+      "state": "Punjab",
+      "status": "success",
+      "new": 2624,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bulandshahr",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 2990,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Greater Noida",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 3113,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bathinda",
+      "state": "Punjab",
+      "status": "success",
+      "new": 2696,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Muzaffarnagar",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 2765,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Chikkaballapur",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 2692,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Baghpat",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 2564,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kalaburagi",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 2348,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Hubballi",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 2577,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Hapur",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 2677,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Manesar",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2385,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ratlam",
+      "state": "Madhya Pradesh",
+      "status": "success",
+      "new": 2584,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bahadurgarh",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2419,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Yamunanagar",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2329,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Damoh",
+      "state": "Madhya Pradesh",
+      "status": "success",
+      "new": 2255,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bhiwani",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2400,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kurukshetra",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2511,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Palwal",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2349,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Sonepat",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2119,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Panipat",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2195,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Dharuhera",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2180,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Fatehabad",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2170,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ambala",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2419,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Hisar",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2219,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Karnal",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2439,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Sirsa",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2361,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ballabgarh",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2415,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ankleshwar",
+      "state": "Gujarat",
+      "status": "success",
+      "new": 2439,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "status": "success",
+      "new": 2779,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Jind",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2371,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Mandikhera",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2322,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Narnaul",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2298,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Vatva",
+      "state": "Gujarat",
+      "status": "success",
+      "new": 2715,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Maihar",
+      "state": "Madhya Pradesh",
+      "status": "success",
+      "new": 1975,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Vapi",
+      "state": "Gujarat",
+      "status": "success",
+      "new": 2283,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Guwahati",
+      "state": "Assam",
+      "status": "success",
+      "new": 2823,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kaithal",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2404,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Loni",
+      "state": "Unknown",
+      "status": "success",
+      "new": 195,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Eloor",
+      "state": "Kerala",
+      "status": "success",
+      "new": 2067,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 1744,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kalyan",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 2373,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Meerut",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 2630,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Mysuru",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 2401,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Chandigarh",
+      "state": "Chandigarh",
+      "status": "success",
+      "new": 2635,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Shillong",
+      "state": "Meghalaya",
+      "status": "success",
+      "new": 1832,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "status": "success",
+      "new": 2602,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "status": "success",
+      "new": 2610,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Jabalpur",
+      "state": "Madhya Pradesh",
+      "status": "success",
+      "new": 2595,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Katni",
+      "state": "Madhya Pradesh",
+      "status": "success",
+      "new": 2538,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ramanagara",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 2212,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Yadgir",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 2189,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Vijayapura",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 2032,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Chikkamagaluru",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 2026,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Gwalior",
+      "state": "Madhya Pradesh",
+      "status": "success",
+      "new": 2460,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ernakulam",
+      "state": "Kerala",
+      "status": "success",
+      "new": 827,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kochi",
+      "state": "Kerala",
+      "status": "success",
+      "new": 1186,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "status": "success",
+      "new": 998,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Sagar",
+      "state": "Madhya Pradesh",
+      "status": "success",
+      "new": 2352,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bagalkot",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 2110,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kannur",
+      "state": "Kerala",
+      "status": "success",
+      "new": 1979,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Nandesari",
+      "state": "Gujarat",
+      "status": "success",
+      "new": 1227,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kollam",
+      "state": "Kerala",
+      "status": "success",
+      "new": 1755,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Hajipur",
+      "state": "Bihar",
+      "status": "success",
+      "new": 2281,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Aizawl",
+      "state": "Mizoram",
+      "status": "success",
+      "new": 2005,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Charkhi Dadri",
+      "state": "Haryana",
+      "status": "success",
+      "new": 2027,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kohima",
+      "state": "Nagaland",
+      "status": "success",
+      "new": 2016,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Thrissur",
+      "state": "Kerala",
+      "status": "success",
+      "new": 1781,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Agartala",
+      "state": "Tripura",
+      "status": "success",
+      "new": 2003,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Madikeri",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 2111,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Thoothukudi",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 2087,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Shivamogga",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 2068,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Chamarajanagar",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 2032,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Raichur",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 1084,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Koppal",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 1517,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bidar",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 860,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Gadag",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 1350,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Mangalore",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 1690,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Gummidipoondi",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 1719,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kolar",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 844,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "status": "success",
+      "new": 2033,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Davanagere",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 1491,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Srinagar",
+      "state": "Jammu and Kashmir",
+      "status": "success",
+      "new": 1181,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Udupi",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 817,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Hassan",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 1152,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Naharlagun",
+      "state": "Arunachal Pradesh",
+      "status": "success",
+      "new": 1102,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Prayagraj",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 2015,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Gorakhpur",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 1850,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bettiah",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1349,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Darbhanga",
+      "state": "Bihar",
+      "status": "success",
+      "new": 463,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Motihari",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1510,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Firozabad",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 1910,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bihar Sharif",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1323,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Vrindavan",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 1863,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bilaspur",
+      "state": "Chhattisgarh",
+      "status": "success",
+      "new": 1634,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Munger",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1551,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Sasaram",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1451,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bhilai",
+      "state": "Chhattisgarh",
+      "status": "success",
+      "new": 1523,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bhagalpur",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1781,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Chhapra",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1491,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Katihar",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1561,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kishanganj",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1541,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Purnia",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1498,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Saharsa",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1486,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Siwan",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1244,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Rajgir",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1339,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Buxar",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1035,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Araria",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1459,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Arrah",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1418,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Manguraha",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1137,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Jhansi",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 1642,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Baddi",
+      "state": "Himachal Pradesh",
+      "status": "success",
+      "new": 1668,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Samastipur",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1309,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Begusarai",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1107,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Gangtok",
+      "state": "Sikkim",
+      "status": "success",
+      "new": 1260,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Haveri",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 903,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Imphal",
+      "state": "Manipur",
+      "status": "success",
+      "new": 886,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "status": "success",
+      "new": 1429,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Aurangabad (Bihar)",
+      "state": "Bihar",
+      "status": "success",
+      "new": 1182,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bareilly",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 1610,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Khurja",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 1501,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Belgaum",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 1044,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ramanathapuram",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 1060,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Hosur",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 532,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Chengalpattu",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 533,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Anantapur",
+      "state": "Andhra Pradesh",
+      "status": "success",
+      "new": 1317,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ooty",
+      "status": "error",
+      "error": "attempt to write a readonly database"
+    },
+    {
+      "city": "Tiruppur",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 59,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Vellore",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 555,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 641,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Dindigul",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 609,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Sivasagar",
+      "state": "Assam",
+      "status": "success",
+      "new": 1480,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Korba",
+      "state": "Chhattisgarh",
+      "status": "success",
+      "new": 1405,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Raipur",
+      "state": "Chhattisgarh",
+      "status": "success",
+      "new": 1442,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kanchipuram",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 573,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Tirupur",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 829,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Surat",
+      "state": "Gujarat",
+      "status": "success",
+      "new": 1244,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Chittoor",
+      "state": "Andhra Pradesh",
+      "status": "success",
+      "new": 1190,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Dharwad",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 1142,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Nalbari",
+      "state": "Assam",
+      "status": "success",
+      "new": 1259,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Baripada",
+      "state": "Odisha",
+      "status": "success",
+      "new": 1356,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bileipada",
+      "state": "Odisha",
+      "status": "success",
+      "new": 1266,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Keonjhar",
+      "state": "Odisha",
+      "status": "success",
+      "new": 1276,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Nayagarh",
+      "state": "Odisha",
+      "status": "success",
+      "new": 1205,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Rairangpur",
+      "state": "Odisha",
+      "status": "success",
+      "new": 1256,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Rourkela",
+      "state": "Odisha",
+      "status": "success",
+      "new": 1457,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Suakati",
+      "state": "Odisha",
+      "status": "success",
+      "new": 1168,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Tensa",
+      "state": "Odisha",
+      "status": "success",
+      "new": 1183,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ariyalur",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 883,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Byrnihat (Assam)",
+      "state": "Assam",
+      "status": "success",
+      "new": 1125,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kadapa",
+      "state": "Andhra Pradesh",
+      "status": "success",
+      "new": 1118,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bharatpur",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1371,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Nagaon",
+      "state": "Assam",
+      "status": "success",
+      "new": 1257,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Rishikesh",
+      "state": "Uttarakhand",
+      "status": "success",
+      "new": 1245,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kashipur",
+      "state": "Uttarakhand",
+      "status": "success",
+      "new": 995,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Dhanbad",
+      "state": "Jharkhand",
+      "status": "success",
+      "new": 959,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Barmer",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1339,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bikaner",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1301,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Chhal",
+      "state": "Chhattisgarh",
+      "status": "success",
+      "new": 1106,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Churu",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1284,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Dausa",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1317,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Dholpur",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1195,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Hanumangarh",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1282,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Jhalawar",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1339,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Jhunjhunu",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1347,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Karauli",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1229,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kunjemura",
+      "state": "Chhattisgarh",
+      "status": "success",
+      "new": 1181,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Pratapgarh",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1326,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Sawai Madhopur",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1290,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Sikar",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1338,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Silchar",
+      "state": "Assam",
+      "status": "success",
+      "new": 1337,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Sirohi",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1250,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Sri Ganganagar",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1278,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Tonk",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1244,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Tumidih",
+      "state": "Chhattisgarh",
+      "status": "success",
+      "new": 894,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Chittorgarh",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1254,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Cuddalore",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 1046,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Milupara",
+      "state": "Chhattisgarh",
+      "status": "success",
+      "new": 775,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Rajsamand",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1294,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Banswara",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1302,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Palkalaiperur",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 700,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Tumakuru",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 764,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kolhapur",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 1298,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bhilwara",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1189,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bundi",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1217,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1285,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Pimpri-Chinchwad",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 1186,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Latur",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 1239,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 1288,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Nagaur",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1241,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Akola",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 1259,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 1228,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Jalna",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 1028,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Sangli",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 1143,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Badlapur",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 1191,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Nanded",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 1127,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Baran",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1222,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Belapur",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 1180,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Dhule",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 1155,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Parbhani",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 1055,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bhiwandi",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 1158,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Mahad",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 1170,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ulhasnagar",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 1199,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Balasore",
+      "state": "Odisha",
+      "status": "success",
+      "new": 1106,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Angul",
+      "state": "Odisha",
+      "status": "success",
+      "new": 1086,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "status": "success",
+      "new": 1122,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Byasanagar",
+      "state": "Odisha",
+      "status": "success",
+      "new": 1064,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Cuttack",
+      "state": "Odisha",
+      "status": "success",
+      "new": 1075,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Barbil",
+      "state": "Odisha",
+      "status": "success",
+      "new": 1103,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Jalore",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 1097,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Barrackpore",
+      "state": "West Bengal",
+      "status": "success",
+      "new": 1036,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Karwar",
+      "state": "Karnataka",
+      "status": "success",
+      "new": 483,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 375,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ahmednagar",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 912,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Boisar",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 923,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Dungarpur",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 960,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Malegaon",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 927,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Mira-Bhayandar",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 912,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Pathardih",
+      "state": "Jharkhand",
+      "status": "success",
+      "new": 26,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Virar",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 937,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Virudhunagar",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 435,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Tirunelveli",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 411,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Karur",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 331,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 454,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Pudukottai",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 400,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Thanjavur",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 368,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Nagapattinam",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 281,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ranipet",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 220,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Tirumala",
+      "state": "Andhra Pradesh",
+      "status": "success",
+      "new": 680,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Sri Vijaya Puram",
+      "state": "Andaman & Nicobar",
+      "status": "success",
+      "new": 104,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Namakkal",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 109,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Panchgaon",
+      "state": "Haryana",
+      "status": "success",
+      "new": 560,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Perundurai",
+      "state": "Tamil Nadu",
+      "status": "success",
+      "new": 350,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Pampore",
+      "state": "Jammu and Kashmir",
+      "status": "success",
+      "new": 261,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Rajkot",
+      "state": "Gujarat",
+      "status": "success",
+      "new": 311,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "status": "success",
+      "new": 318,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Bhavnagar",
+      "state": "Gujarat",
+      "status": "success",
+      "new": 302,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Mehsana",
+      "state": "Gujarat",
+      "status": "success",
+      "new": 301,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Raebareli",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 191,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ambernath",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 252,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Eluru",
+      "state": "Andhra Pradesh",
+      "status": "success",
+      "new": 263,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Guntur",
+      "state": "Andhra Pradesh",
+      "status": "success",
+      "new": 266,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Machilipatnam",
+      "state": "Andhra Pradesh",
+      "status": "success",
+      "new": 247,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Nellore",
+      "state": "Andhra Pradesh",
+      "status": "success",
+      "new": 235,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Byrnihat (Meghalaya)",
+      "state": "Meghalaya",
+      "status": "success",
+      "new": 183,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Mathura",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 155,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Beed",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 167,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Fatehpur Sikri",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 130,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Hingoli",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 166,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Khairthal",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 126,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Khora",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 162,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Modinagar",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 124,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Satara",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 155,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Dombivli",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 166,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kurnool",
+      "state": "Andhra Pradesh",
+      "status": "success",
+      "new": 153,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Shamli",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 126,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kakinada",
+      "state": "Andhra Pradesh",
+      "status": "success",
+      "new": 118,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Srikakulam",
+      "state": "Andhra Pradesh",
+      "status": "success",
+      "new": 84,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Gajraula",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 136,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Leh",
+      "state": "Ladakh",
+      "status": "success",
+      "new": 94,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Baraut",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 98,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Paradeep",
+      "state": "Odisha",
+      "status": "success",
+      "new": 89,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Anpara",
+      "state": "Uttar Pradesh",
+      "status": "success",
+      "new": 52,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Madhubani",
+      "state": "Bihar",
+      "status": "success",
+      "new": 46,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Sitamarhi",
+      "state": "Bihar",
+      "status": "success",
+      "new": 54,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ongole",
+      "state": "Andhra Pradesh",
+      "status": "success",
+      "new": 51,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Jamui",
+      "state": "Bihar",
+      "status": "success",
+      "new": 49,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kiul",
+      "state": "Bihar",
+      "status": "success",
+      "new": 48,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Gopalganj",
+      "state": "Bihar",
+      "status": "success",
+      "new": 43,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Deeg",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 43,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Kotputli",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 35,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Vasai",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 28,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Ramgarh",
+      "state": "Bihar",
+      "status": "success",
+      "new": 25,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Neemrana",
+      "state": "Rajasthan",
+      "status": "success",
+      "new": 19,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Vasai-Virar",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 13,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Alibaug",
+      "state": "Maharashtra",
+      "status": "success",
+      "new": 12,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Banka",
+      "state": "Bihar",
+      "status": "success",
+      "new": 10,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Jehanabad",
+      "state": "Bihar",
+      "status": "success",
+      "new": 10,
+      "dup": 0,
+      "error": ""
+    },
+    {
+      "city": "Sheohar",
+      "state": "Bihar",
+      "status": "success",
+      "new": 6,
+      "dup": 0,
+      "error": ""
+    }
+  ],
+  "finished_at": "2026-12-17 10:08:02"
+}

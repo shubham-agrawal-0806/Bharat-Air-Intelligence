@@ -1,0 +1,42 @@
+[
+  {
+    "city": "Delhi",
+    "status": "ok",
+    "total_aqi_records": 4220,
+    "new_imported": 0,
+    "db_count": 4220,
+    "idempotency": "PASS"
+  },
+  {
+    "city": "Mumbai",
+    "status": "ok",
+    "total_aqi_records": 3964,
+    "new_imported": 0,
+    "db_count": 3964,
+    "idempotency": "PASS"
+  },
+  {
+    "city": "Bengaluru",
+    "status": "ok",
+    "total_aqi_records": 4195,
+    "new_imported": 4195,
+    "db_count": 4195,
+    "idempotency": "PASS"
+  },
+  {
+    "city": "Agra",
+    "status": "ok",
+    "total_aqi_records": 4001,
+    "new_imported": 0,
+    "db_count": 4001,
+    "idempotency": "PASS"
+  },
+  {
+    "city": "Chennai",
+    "status": "ok",
+    "total_aqi_records": 4151,
+    "new_imported": 0,
+    "db_count": 4151,
+    "idempotency": "PASS"
+  }
+]

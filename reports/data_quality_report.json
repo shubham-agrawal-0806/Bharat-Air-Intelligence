@@ -1,0 +1,154 @@
+{
+  "generated_at": "2026-12-17 13:27:27 UTC",
+  "checks": {
+    "missing_timestamps": 0,
+    "missing_values": 128,
+    "negative_values": 548,
+    "physical_bounds_outliers": {
+      "total": 574,
+      "by_pollutant": {
+        "pm2.5": 486,
+        "pm10": 88
+      }
+    },
+    "unit_distribution": [
+      {
+        "pollutant_code": "aqi",
+        "unit": "AQI",
+        "cnt": 557110
+      },
+      {
+        "pollutant_code": "co",
+        "unit": "mg/m\u00b3",
+        "cnt": 21002
+      },
+      {
+        "pollutant_code": "no2",
+        "unit": "\u00b5g/m\u00b3",
+        "cnt": 21133
+      },
+      {
+        "pollutant_code": "ozone",
+        "unit": "\u00b5g/m\u00b3",
+        "cnt": 20266
+      },
+      {
+        "pollutant_code": "pm10",
+        "unit": "\u00b5g/m\u00b3",
+        "cnt": 6103864
+      },
+      {
+        "pollutant_code": "pm2.5",
+        "unit": "\u00b5g/m\u00b3",
+        "cnt": 6755689
+      },
+      {
+        "pollutant_code": "so2",
+        "unit": "\u00b5g/m\u00b3",
+        "cnt": 21263
+      }
+    ],
+    "station_identity_mismatches": 0,
+    "cross_source_conflict_stations": 8,
+    "long_gaps_top15_pm25_stations": [
+      {
+        "station": "Delhi (City Average)",
+        "pm25_records": 69784,
+        "gaps_over_48h": 1,
+        "max_gap_hours": 35065.0
+      },
+      {
+        "station": "Mumbai (City Average)",
+        "pm25_records": 69673,
+        "gaps_over_48h": 1,
+        "max_gap_hours": 35065.0
+      },
+      {
+        "station": "Bengaluru (City Average)",
+        "pm25_records": 67865,
+        "gaps_over_48h": 1,
+        "max_gap_hours": 35059.5
+      },
+      {
+        "station": "Chennai (City Average)",
+        "pm25_records": 67664,
+        "gaps_over_48h": 2,
+        "max_gap_hours": 35059.5
+      },
+      {
+        "station": "Hyderabad (City Average)",
+        "pm25_records": 67494,
+        "gaps_over_48h": 2,
+        "max_gap_hours": 35065.0
+      },
+      {
+        "station": "Sanjay Palace, Agra - UPPCB",
+        "pm25_records": 65636,
+        "gaps_over_48h": 68,
+        "max_gap_hours": 20202.0
+      },
+      {
+        "station": "Zoo Park, Hyderabad - TSPCB",
+        "pm25_records": 61333,
+        "gaps_over_48h": 74,
+        "max_gap_hours": 20202.0
+      },
+      {
+        "station": "Kolkata (City Average)",
+        "pm25_records": 61025,
+        "gaps_over_48h": 0,
+        "max_gap_hours": 0.0
+      },
+      {
+        "station": "Lucknow (City Average)",
+        "pm25_records": 61025,
+        "gaps_over_48h": 0,
+        "max_gap_hours": 0.0
+      },
+      {
+        "station": "Patna (City Average)",
+        "pm25_records": 61021,
+        "gaps_over_48h": 0,
+        "max_gap_hours": 0.0
+      },
+      {
+        "station": "Jaipur (City Average)",
+        "pm25_records": 61002,
+        "gaps_over_48h": 0,
+        "max_gap_hours": 0.0
+      },
+      {
+        "station": "Chandigarh (City Average)",
+        "pm25_records": 60732,
+        "gaps_over_48h": 0,
+        "max_gap_hours": 0.0
+      },
+      {
+        "station": "Sector-6, Panchkula - HSPCB",
+        "pm25_records": 60502,
+        "gaps_over_48h": 81,
+        "max_gap_hours": 20417.0
+      },
+      {
+        "station": "Agra (City Average)",
+        "pm25_records": 60463,
+        "gaps_over_48h": 2,
+        "max_gap_hours": 77.0
+      },
+      {
+        "station": "Ahmedabad (City Average)",
+        "pm25_records": 60304,
+        "gaps_over_48h": 0,
+        "max_gap_hours": 0.0
+      }
+    ]
+  },
+  "total_observations": 13500327,
+  "flag_breakdown": {
+    "flagged_by_source": 933,
+    "missing_value": 128,
+    "suspect_negative": 548,
+    "suspected_outlier": 9,
+    "valid": 13498709
+  }
+}

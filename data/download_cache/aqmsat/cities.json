@@ -1,0 +1,6825 @@
+[
+  {
+    "city": "Agartala",
+    "state": "Tripura",
+    "bulletin": {
+      "from": "2020-11-09",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Tripura",
+      "city": "Agartala"
+    }
+  },
+  {
+    "city": "Agra",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2015-05-01",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Agra"
+    }
+  },
+  {
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "bulletin": {
+      "from": "2015-05-01",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Gujarat",
+      "city": "Ahmedabad"
+    }
+  },
+  {
+    "city": "Ahmednagar",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2024-03-01",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Ahmednagar"
+    }
+  },
+  {
+    "city": "Aizawl",
+    "state": "Mizoram",
+    "bulletin": {
+      "from": "2020-03-19",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Mizoram",
+      "city": "Aizawl"
+    }
+  },
+  {
+    "city": "Ajmer",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2017-10-26",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Ajmer"
+    }
+  },
+  {
+    "city": "Akola",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2023-06-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Akola"
+    }
+  },
+  {
+    "city": "Alibaug",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2026-12-05",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Alibaug"
+    }
+  },
+  {
+    "city": "Alwar",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2017-10-19",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Alwar"
+    }
+  },
+  {
+    "city": "Amaravati",
+    "state": "Andhra Pradesh",
+    "bulletin": {
+      "from": "2017-12-01",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Andhra Pradesh",
+      "city": "Amaravati"
+    }
+  },
+  {
+    "city": "Ambala",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2019-01-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Ambala"
+    }
+  },
+  {
+    "city": "Ambernath",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2026-03-11",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Ambernath"
+    }
+  },
+  {
+    "city": "Amravati",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2023-06-01",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Amravati"
+    }
+  },
+  {
+    "city": "Amritsar",
+    "state": "Punjab",
+    "bulletin": {
+      "from": "2017-03-07",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Punjab",
+      "city": "Amritsar"
+    }
+  },
+  {
+    "city": "Anantapur",
+    "state": "Andhra Pradesh",
+    "bulletin": {
+      "from": "2022-08-27",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Andhra Pradesh",
+      "city": "Anantapur"
+    }
+  },
+  {
+    "city": "Angul",
+    "state": "Odisha",
+    "bulletin": {
+      "from": "2023-10-26",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Odisha",
+      "city": "Angul"
+    }
+  },
+  {
+    "city": "Ankleshwar",
+    "state": "Gujarat",
+    "bulletin": {
+      "from": "2019-02-05",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Gujarat",
+      "city": "Ankleshwar"
+    }
+  },
+  {
+    "city": "Anpara",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2026-10-10",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Anpara"
+    }
+  },
+  {
+    "city": "Araria",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2021-12-17",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Araria"
+    }
+  },
+  {
+    "city": "Ariyalur",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2022-12-21",
+      "to": "2025-12-15"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Ariyalur"
+    }
+  },
+  {
+    "city": "Arrah",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2021-12-17",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Arrah"
+    }
+  },
+  {
+    "city": "Asansol",
+    "state": "West Bengal",
+    "bulletin": {
+      "from": "2018-02-04",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "West Bengal",
+      "city": "Asansol"
+    }
+  },
+  {
+    "city": "Aurangabad (Bihar)",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2022-05-06",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Aurangabad"
+    }
+  },
+  {
+    "city": "Aurangabad (Maharashtra)",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2016-09-07",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Aurangabad"
+    }
+  },
+  {
+    "city": "Baddi",
+    "state": "Himachal Pradesh",
+    "bulletin": {
+      "from": "2022-03-12",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Himachal Pradesh",
+      "city": "Baddi"
+    }
+  },
+  {
+    "city": "Badlapur",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2023-06-17",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Badlapur"
+    }
+  },
+  {
+    "city": "Bagalkot",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2020-02-11",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Bagalkot"
+    }
+  },
+  {
+    "city": "Baghpat",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2018-08-02",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Baghpat"
+    }
+  },
+  {
+    "city": "Bahadurgarh",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2019-01-07",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Bahadurgarh"
+    }
+  },
+  {
+    "city": "Balasore",
+    "state": "Odisha",
+    "bulletin": {
+      "from": "2023-10-24",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Odisha",
+      "city": "Balasore"
+    }
+  },
+  {
+    "city": "Ballabgarh",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2019-01-29",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Ballabgarh"
+    }
+  },
+  {
+    "city": "Banka",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2026-12-05",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Banka"
+    }
+  },
+  {
+    "city": "Banswara",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-03-15",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Banswara"
+    }
+  },
+  {
+    "city": "Baran",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-06-20",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Baran"
+    }
+  },
+  {
+    "city": "Baraut",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2026-08-14",
+      "to": "2026-12-18"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Baraut"
+    }
+  },
+  {
+    "city": "Barbil",
+    "state": "Odisha",
+    "bulletin": {
+      "from": "2023-11-03",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Odisha",
+      "city": "Barbil"
+    }
+  },
+  {
+    "city": "Bareilly",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2022-06-03",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Bareilly"
+    }
+  },
+  {
+    "city": "Baripada",
+    "state": "Odisha",
+    "bulletin": {
+      "from": "2022-11-27",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Odisha",
+      "city": "Baripada"
+    }
+  },
+  {
+    "city": "Barmer",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Barmer"
+    }
+  },
+  {
+    "city": "Barrackpore",
+    "state": "West Bengal",
+    "bulletin": {
+      "from": "2023-12-02",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "West Bengal",
+      "city": "Barrackpore"
+    }
+  },
+  {
+    "city": "Bathinda",
+    "state": "Punjab",
+    "bulletin": {
+      "from": "2018-06-08",
+      "to": "2026-12-04"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO"
+    ],
+    "hourly": {
+      "state": "Punjab",
+      "city": "Bathinda"
+    }
+  },
+  {
+    "city": "Beed",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2026-06-24",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Beed"
+    }
+  },
+  {
+    "city": "Begusarai",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2022-04-05",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Begusarai"
+    }
+  },
+  {
+    "city": "Belapur",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2023-06-20",
+      "to": "2026-12-18"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Belapur"
+    }
+  },
+  {
+    "city": "Belgaum",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2022-08-09",
+      "to": "2026-12-16"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Belgaum"
+    }
+  },
+  {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2015-05-02",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Bengaluru"
+    }
+  },
+  {
+    "city": "Bettiah",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2021-07-18",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Bettiah"
+    }
+  },
+  {
+    "city": "Bhagalpur",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2021-11-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Bhagalpur"
+    }
+  },
+  {
+    "city": "Bharatpur",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-02-02",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Bharatpur"
+    }
+  },
+  {
+    "city": "Bhavnagar",
+    "state": "Gujarat",
+    "bulletin": {
+      "from": "2026-02-14",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Gujarat",
+      "city": "Bhavnagar"
+    }
+  },
+  {
+    "city": "Bhilai",
+    "state": "Chhattisgarh",
+    "bulletin": {
+      "from": "2021-11-18",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Chhattisgarh",
+      "city": "Bhilai"
+    }
+  },
+  {
+    "city": "Bhilwara",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-05-16",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Bhilwara"
+    }
+  },
+  {
+    "city": "Bhiwadi",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2017-10-16",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Bhiwadi"
+    }
+  },
+  {
+    "city": "Bhiwandi",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2023-06-21",
+      "to": "2026-12-18"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Bhiwandi"
+    }
+  },
+  {
+    "city": "Bhiwani",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2019-01-09",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Bhiwani"
+    }
+  },
+  {
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "bulletin": {
+      "from": "2019-09-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Madhya Pradesh",
+      "city": "Bhopal"
+    }
+  },
+  {
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "bulletin": {
+      "from": "2023-11-02",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Odisha",
+      "city": "Bhubaneswar"
+    }
+  },
+  {
+    "city": "Bidar",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2021-01-04",
+      "to": "2026-04-10"
+    },
+    "pollutants": [
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "PM2.5",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Bidar"
+    }
+  },
+  {
+    "city": "Bihar Sharif",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2021-07-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Bihar Sharif"
+    }
+  },
+  {
+    "city": "Bikaner",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Bikaner"
+    }
+  },
+  {
+    "city": "Bilaspur",
+    "state": "Chhattisgarh",
+    "bulletin": {
+      "from": "2021-09-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO"
+    ],
+    "hourly": {
+      "state": "Chhattisgarh",
+      "city": "Bilaspur"
+    }
+  },
+  {
+    "city": "Bileipada",
+    "state": "Odisha",
+    "bulletin": {
+      "from": "2022-11-27",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Odisha",
+      "city": "Bileipada"
+    }
+  },
+  {
+    "city": "Boisar",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2024-03-01",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Boisar"
+    }
+  },
+  {
+    "city": "Brajrajnagar",
+    "state": "Odisha",
+    "bulletin": {
+      "from": "2018-02-15",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Odisha",
+      "city": "Brajrajnagar"
+    }
+  },
+  {
+    "city": "Bulandshahr",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2018-05-26",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Bulandshahr"
+    }
+  },
+  {
+    "city": "Bundi",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-05-16",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Bundi"
+    }
+  },
+  {
+    "city": "Buxar",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2021-12-01",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Buxar"
+    }
+  },
+  {
+    "city": "Byasanagar",
+    "state": "Odisha",
+    "bulletin": {
+      "from": "2023-11-02",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Odisha",
+      "city": "Byasanagar"
+    }
+  },
+  {
+    "city": "Byrnihat (Assam)",
+    "state": "Assam",
+    "bulletin": {
+      "from": "2022-12-24",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Assam",
+      "city": "Byrnihat"
+    }
+  },
+  {
+    "city": "Byrnihat (Meghalaya)",
+    "state": "Meghalaya",
+    "bulletin": {
+      "from": "2026-03-31",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO"
+    ],
+    "hourly": {
+      "state": "Meghalaya",
+      "city": "Byrnihat"
+    }
+  },
+  {
+    "city": "Chamarajanagar",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2020-11-14",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Chamarajanagar"
+    }
+  },
+  {
+    "city": "Chandigarh",
+    "state": "Chandigarh",
+    "bulletin": {
+      "from": "2019-09-17",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Chandigarh",
+      "city": "Chandigarh"
+    }
+  },
+  {
+    "city": "Chandrapur",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2015-08-20",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Chandrapur"
+    }
+  },
+  {
+    "city": "Charkhi Dadri",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2020-04-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Charkhi Dadri"
+    }
+  },
+  {
+    "city": "Chengalpattu",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2022-08-13",
+      "to": "2025-11-12"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Chengalpattu"
+    }
+  },
+  {
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2015-05-01",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Chennai"
+    }
+  },
+  {
+    "city": "Chhal",
+    "state": "Chhattisgarh",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Chhattisgarh",
+      "city": "Chhal"
+    }
+  },
+  {
+    "city": "Chhapra",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2021-11-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Chhapra"
+    }
+  },
+  {
+    "city": "Chikkaballapur",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2018-07-05",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Chikkaballapur"
+    }
+  },
+  {
+    "city": "Chikkamagaluru",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2020-02-03",
+      "to": "2026-12-18"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Chikkamagaluru"
+    }
+  },
+  {
+    "city": "Chittoor",
+    "state": "Andhra Pradesh",
+    "bulletin": {
+      "from": "2022-11-22",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Andhra Pradesh",
+      "city": "Chittoor"
+    }
+  },
+  {
+    "city": "Chittorgarh",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-03-14",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Chittorgarh"
+    }
+  },
+  {
+    "city": "Churu",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Churu"
+    }
+  },
+  {
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2019-06-14",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Coimbatore"
+    }
+  },
+  {
+    "city": "Cuddalore",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2023-03-14",
+      "to": "2026-12-07"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Cuddalore"
+    }
+  },
+  {
+    "city": "Cuttack",
+    "state": "Odisha",
+    "bulletin": {
+      "from": "2023-11-02",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Odisha",
+      "city": "Cuttack"
+    }
+  },
+  {
+    "city": "Damoh",
+    "state": "Madhya Pradesh",
+    "bulletin": {
+      "from": "2019-01-08",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Madhya Pradesh",
+      "city": "Damoh"
+    }
+  },
+  {
+    "city": "Darbhanga",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2021-07-18",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Darbhanga"
+    }
+  },
+  {
+    "city": "Dausa",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Dausa"
+    }
+  },
+  {
+    "city": "Davanagere",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2021-02-03",
+      "to": "2026-12-12"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Davanagere"
+    }
+  },
+  {
+    "city": "Deeg",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2026-11-03",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Deeg"
+    }
+  },
+  {
+    "city": "Dehradun",
+    "state": "Uttarakhand",
+    "bulletin": {
+      "from": "2022-04-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttarakhand",
+      "city": "Dehradun"
+    }
+  },
+  {
+    "city": "Delhi",
+    "state": "Delhi",
+    "bulletin": {
+      "from": "2015-05-01",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Delhi",
+      "city": "Delhi"
+    }
+  },
+  {
+    "city": "Dewas",
+    "state": "Madhya Pradesh",
+    "bulletin": {
+      "from": "2017-11-25",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Madhya Pradesh",
+      "city": "Dewas"
+    }
+  },
+  {
+    "city": "Dhanbad",
+    "state": "Jharkhand",
+    "bulletin": {
+      "from": "2023-02-28",
+      "to": "2026-12-04"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Jharkhand",
+      "city": "Dhanbad"
+    }
+  },
+  {
+    "city": "Dharuhera",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2019-01-22",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Dharuhera"
+    }
+  },
+  {
+    "city": "Dharwad",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2022-11-22",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Dharwad"
+    }
+  },
+  {
+    "city": "Dholpur",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Dholpur"
+    }
+  },
+  {
+    "city": "Dhule",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2023-06-20",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Dhule"
+    }
+  },
+  {
+    "city": "Dindigul",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2022-09-13",
+      "to": "2026-07-10"
+    },
+    "pollutants": [
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "PM2.5",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Dindigul"
+    }
+  },
+  {
+    "city": "Dombivli",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2026-06-25",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Dombivli"
+    }
+  },
+  {
+    "city": "Dungarpur",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2024-03-01",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Dungarpur"
+    }
+  },
+  {
+    "city": "Durgapur",
+    "state": "West Bengal",
+    "bulletin": {
+      "from": "2016-09-25",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "West Bengal",
+      "city": "Durgapur"
+    }
+  },
+  {
+    "city": "Eloor",
+    "state": "Kerala",
+    "bulletin": {
+      "from": "2019-05-29",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Kerala",
+      "city": "Eloor"
+    }
+  },
+  {
+    "city": "Eluru",
+    "state": "Andhra Pradesh",
+    "bulletin": {
+      "from": "2026-03-12",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Andhra Pradesh",
+      "city": "Eluru"
+    }
+  },
+  {
+    "city": "Ernakulam",
+    "state": "Kerala",
+    "bulletin": {
+      "from": "2020-02-05",
+      "to": "2022-11-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Kerala",
+      "city": "Ernakulam"
+    }
+  },
+  {
+    "city": "Faridabad",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2015-05-01",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Faridabad"
+    }
+  },
+  {
+    "city": "Fatehabad",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2019-01-22",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Fatehabad"
+    }
+  },
+  {
+    "city": "Fatehpur Sikri",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2026-06-24",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Fatehpur Sikri"
+    }
+  },
+  {
+    "city": "Firozabad",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2021-07-19",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Firozabad"
+    }
+  },
+  {
+    "city": "Gadag",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2021-01-04",
+      "to": "2026-11-30"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Gadag"
+    }
+  },
+  {
+    "city": "Gajraula",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2026-07-29",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Gajraula"
+    }
+  },
+  {
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "bulletin": {
+      "from": "2019-02-05",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Gujarat",
+      "city": "Gandhinagar"
+    }
+  },
+  {
+    "city": "Gangtok",
+    "state": "Sikkim",
+    "bulletin": {
+      "from": "2022-04-07",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Sikkim",
+      "city": "Gangtok"
+    }
+  },
+  {
+    "city": "Gaya",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2015-12-28",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Gaya"
+    }
+  },
+  {
+    "city": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2017-05-03",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Ghaziabad"
+    }
+  },
+  {
+    "city": "Gopalganj",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2026-10-31",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Gopalganj"
+    }
+  },
+  {
+    "city": "Gorakhpur",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2021-07-01",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Gorakhpur"
+    }
+  },
+  {
+    "city": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2018-05-26",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Greater Noida"
+    }
+  },
+  {
+    "city": "Gummidipoondi",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2021-01-06",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Gummidipoondi"
+    }
+  },
+  {
+    "city": "Guntur",
+    "state": "Andhra Pradesh",
+    "bulletin": {
+      "from": "2026-03-12",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Andhra Pradesh",
+      "city": "Guntur"
+    }
+  },
+  {
+    "city": "Gurugram",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2015-12-15",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Gurugram"
+    }
+  },
+  {
+    "city": "Guwahati",
+    "state": "Assam",
+    "bulletin": {
+      "from": "2019-02-19",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Assam",
+      "city": "Guwahati"
+    }
+  },
+  {
+    "city": "Gwalior",
+    "state": "Madhya Pradesh",
+    "bulletin": {
+      "from": "2020-02-03",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Madhya Pradesh",
+      "city": "Gwalior"
+    }
+  },
+  {
+    "city": "Hajipur",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2020-03-04",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Hajipur"
+    }
+  },
+  {
+    "city": "Haldia",
+    "state": "West Bengal",
+    "bulletin": {
+      "from": "2015-12-28",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "West Bengal",
+      "city": "Haldia"
+    }
+  },
+  {
+    "city": "Hanumangarh",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Hanumangarh"
+    }
+  },
+  {
+    "city": "Hapur",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2018-10-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Hapur"
+    }
+  },
+  {
+    "city": "Hassan",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2021-03-27",
+      "to": "2026-11-26"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Hassan"
+    }
+  },
+  {
+    "city": "Haveri",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2022-04-12",
+      "to": "2026-11-26"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Haveri"
+    }
+  },
+  {
+    "city": "Hingoli",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2026-06-24",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Hingoli"
+    }
+  },
+  {
+    "city": "Hisar",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2019-01-28",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Hisar"
+    }
+  },
+  {
+    "city": "Hosur",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2022-08-10",
+      "to": "2025-11-13"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Hosur"
+    }
+  },
+  {
+    "city": "Howrah",
+    "state": "West Bengal",
+    "bulletin": {
+      "from": "2016-07-05",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "West Bengal",
+      "city": "Howrah"
+    }
+  },
+  {
+    "city": "Hubballi",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2018-09-21",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Hubballi"
+    }
+  },
+  {
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "bulletin": {
+      "from": "2015-05-01",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Telangana",
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "city": "Imphal",
+    "state": "Manipur",
+    "bulletin": {
+      "from": "2022-04-19",
+      "to": "2025-07-28"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Manipur",
+      "city": "Imphal"
+    }
+  },
+  {
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "bulletin": {
+      "from": "2019-09-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Madhya Pradesh",
+      "city": "Indore"
+    }
+  },
+  {
+    "city": "Jabalpur",
+    "state": "Madhya Pradesh",
+    "bulletin": {
+      "from": "2019-09-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Madhya Pradesh",
+      "city": "Jabalpur"
+    }
+  },
+  {
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2015-11-27",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Jaipur"
+    }
+  },
+  {
+    "city": "Jaisalmer",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-05-16",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Jaisalmer"
+    }
+  },
+  {
+    "city": "Jalandhar",
+    "state": "Punjab",
+    "bulletin": {
+      "from": "2018-02-08",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Punjab",
+      "city": "Jalandhar"
+    }
+  },
+  {
+    "city": "Jalgaon",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2023-06-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Jalgaon"
+    }
+  },
+  {
+    "city": "Jalna",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2023-06-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Jalna"
+    }
+  },
+  {
+    "city": "Jalore",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-11-14",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Jalore"
+    }
+  },
+  {
+    "city": "Jamui",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2026-10-28",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Jamui"
+    }
+  },
+  {
+    "city": "Jehanabad",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2026-12-05",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Jehanabad"
+    }
+  },
+  {
+    "city": "Jhalawar",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Jhalawar"
+    }
+  },
+  {
+    "city": "Jhansi",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2022-02-05",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Jhansi"
+    }
+  },
+  {
+    "city": "Jharsuguda",
+    "state": null,
+    "bulletin": {
+      "from": "2018-02-04",
+      "to": "2018-02-04"
+    },
+    "pollutants": [],
+    "hourly": null
+  },
+  {
+    "city": "Jhunjhunu",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Jhunjhunu"
+    }
+  },
+  {
+    "city": "Jind",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2019-02-05",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Jind"
+    }
+  },
+  {
+    "city": "Jodhpur",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2015-12-04",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Jodhpur"
+    }
+  },
+  {
+    "city": "Jorapokhar",
+    "state": "Jharkhand",
+    "bulletin": {
+      "from": "2017-05-20",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Jharkhand",
+      "city": "Jorapokhar"
+    }
+  },
+  {
+    "city": "Kadapa",
+    "state": "Andhra Pradesh",
+    "bulletin": {
+      "from": "2023-01-25",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Andhra Pradesh",
+      "city": "Kadapa"
+    }
+  },
+  {
+    "city": "Kaithal",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2019-02-19",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Kaithal"
+    }
+  },
+  {
+    "city": "Kakinada",
+    "state": "Andhra Pradesh",
+    "bulletin": {
+      "from": "2026-07-25",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Andhra Pradesh",
+      "city": "Kakinada"
+    }
+  },
+  {
+    "city": "Kalaburagi",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2018-08-02",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Kalaburagi"
+    }
+  },
+  {
+    "city": "Kalyan",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2019-06-27",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Kalyan"
+    }
+  },
+  {
+    "city": "Kanchipuram",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2022-10-27",
+      "to": "2025-11-17"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Kanchipuram"
+    }
+  },
+  {
+    "city": "Kannur",
+    "state": "Kerala",
+    "bulletin": {
+      "from": "2020-02-11",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Kerala",
+      "city": "Kannur"
+    }
+  },
+  {
+    "city": "Kanpur",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2015-05-01",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Kanpur"
+    }
+  },
+  {
+    "city": "Karauli",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Karauli"
+    }
+  },
+  {
+    "city": "Karnal",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2019-01-28",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Karnal"
+    }
+  },
+  {
+    "city": "Karur",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2024-10-09",
+      "to": "2026-01-18"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Karur"
+    }
+  },
+  {
+    "city": "Karwar",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2023-12-21",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Karwar"
+    }
+  },
+  {
+    "city": "Kashipur",
+    "state": "Uttarakhand",
+    "bulletin": {
+      "from": "2023-02-14",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttarakhand",
+      "city": "Kashipur"
+    }
+  },
+  {
+    "city": "Katihar",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2021-11-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Katihar"
+    }
+  },
+  {
+    "city": "Katni",
+    "state": "Madhya Pradesh",
+    "bulletin": {
+      "from": "2019-09-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Madhya Pradesh",
+      "city": "Katni"
+    }
+  },
+  {
+    "city": "Keonjhar",
+    "state": "Odisha",
+    "bulletin": {
+      "from": "2022-11-27",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Odisha",
+      "city": "Keonjhar"
+    }
+  },
+  {
+    "city": "Khairthal",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2026-06-24",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Khairthal"
+    }
+  },
+  {
+    "city": "Khanna",
+    "state": "Punjab",
+    "bulletin": {
+      "from": "2018-04-18",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Punjab",
+      "city": "Khanna"
+    }
+  },
+  {
+    "city": "Khora",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2026-06-24",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Khora"
+    }
+  },
+  {
+    "city": "Khurja",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2022-06-03",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Khurja"
+    }
+  },
+  {
+    "city": "Kishanganj",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2021-11-23",
+      "to": "2026-12-18"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Kishanganj"
+    }
+  },
+  {
+    "city": "Kiul",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2026-10-28",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Kiul"
+    }
+  },
+  {
+    "city": "Kochi",
+    "state": "Kerala",
+    "bulletin": {
+      "from": "2020-02-05",
+      "to": "2024-03-13"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Kerala",
+      "city": "Kochi"
+    }
+  },
+  {
+    "city": "Kohima",
+    "state": "Nagaland",
+    "bulletin": {
+      "from": "2020-09-04",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Nagaland",
+      "city": "Kohima"
+    }
+  },
+  {
+    "city": "Kolar",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2021-01-13",
+      "to": "2026-12-10"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Kolar"
+    }
+  },
+  {
+    "city": "Kolhapur",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2023-04-25",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Kolhapur"
+    }
+  },
+  {
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "bulletin": {
+      "from": "2016-07-05",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "West Bengal",
+      "city": "Kolkata"
+    }
+  },
+  {
+    "city": "Kollam",
+    "state": "Kerala",
+    "bulletin": {
+      "from": "2020-03-03",
+      "to": "2026-07-21"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Kerala",
+      "city": "Kollam"
+    }
+  },
+  {
+    "city": "Koppal",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2020-12-20",
+      "to": "2026-12-16"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Koppal"
+    }
+  },
+  {
+    "city": "Korba",
+    "state": "Chhattisgarh",
+    "bulletin": {
+      "from": "2022-10-26",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Chhattisgarh",
+      "city": "Korba"
+    }
+  },
+  {
+    "city": "Kota",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2017-10-24",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Kota"
+    }
+  },
+  {
+    "city": "Kotputli",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2026-11-03",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Kotputli"
+    }
+  },
+  {
+    "city": "Kozhikode",
+    "state": "Kerala",
+    "bulletin": {
+      "from": "2020-02-05",
+      "to": "2023-03-15"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Kerala",
+      "city": "Kozhikode"
+    }
+  },
+  {
+    "city": "Kunjemura",
+    "state": "Chhattisgarh",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Chhattisgarh",
+      "city": "Kunjemura"
+    }
+  },
+  {
+    "city": "Kurnool",
+    "state": "Andhra Pradesh",
+    "bulletin": {
+      "from": "2026-07-04",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Andhra Pradesh",
+      "city": "Kurnool"
+    }
+  },
+  {
+    "city": "Kurukshetra",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2019-01-09",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Kurukshetra"
+    }
+  },
+  {
+    "city": "Latur",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2023-05-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Latur"
+    }
+  },
+  {
+    "city": "Leh",
+    "state": "Ladakh",
+    "bulletin": {
+      "from": "2026-08-11",
+      "to": "2026-12-15"
+    },
+    "pollutants": [
+      "CO",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Ladakh",
+      "city": "Leh"
+    }
+  },
+  {
+    "city": "Loni",
+    "state": null,
+    "bulletin": {
+      "from": "2019-03-06",
+      "to": "2019-10-17"
+    },
+    "pollutants": [],
+    "hourly": null
+  },
+  {
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2015-05-02",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Lucknow"
+    }
+  },
+  {
+    "city": "Ludhiana",
+    "state": "Punjab",
+    "bulletin": {
+      "from": "2017-04-20",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Punjab",
+      "city": "Ludhiana"
+    }
+  },
+  {
+    "city": "Machilipatnam",
+    "state": "Andhra Pradesh",
+    "bulletin": {
+      "from": "2026-03-12",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Andhra Pradesh",
+      "city": "Machilipatnam"
+    }
+  },
+  {
+    "city": "Madhubani",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2026-10-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Madhubani"
+    }
+  },
+  {
+    "city": "Madikeri",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2020-11-09",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Madikeri"
+    }
+  },
+  {
+    "city": "Madurai",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2024-10-09",
+      "to": "2026-08-06"
+    },
+    "pollutants": [
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3",
+      "PM2.5"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Madurai"
+    }
+  },
+  {
+    "city": "Mahad",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2023-06-27",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Mahad"
+    }
+  },
+  {
+    "city": "Maihar",
+    "state": "Madhya Pradesh",
+    "bulletin": {
+      "from": "2019-02-11",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO"
+    ],
+    "hourly": {
+      "state": "Madhya Pradesh",
+      "city": "Maihar"
+    }
+  },
+  {
+    "city": "Malegaon",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2024-03-01",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Malegaon"
+    }
+  },
+  {
+    "city": "Mandi Gobindgarh",
+    "state": "Punjab",
+    "bulletin": {
+      "from": "2017-03-22",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Punjab",
+      "city": "Mandi Gobindgarh"
+    }
+  },
+  {
+    "city": "Mandideep",
+    "state": "Madhya Pradesh",
+    "bulletin": {
+      "from": "2018-01-02",
+      "to": "2026-12-18"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Madhya Pradesh",
+      "city": "Mandideep"
+    }
+  },
+  {
+    "city": "Mandikhera",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2019-02-05",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Mandikhera"
+    }
+  },
+  {
+    "city": "Manesar",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2018-12-12",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Manesar"
+    }
+  },
+  {
+    "city": "Mangalore",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2021-01-04",
+      "to": "2026-12-01"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Mangalore"
+    }
+  },
+  {
+    "city": "Manguraha",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2022-01-02",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Manguraha"
+    }
+  },
+  {
+    "city": "Mathura",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2026-06-16",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Mathura"
+    }
+  },
+  {
+    "city": "Meerut",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2019-07-03",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Meerut"
+    }
+  },
+  {
+    "city": "Mehsana",
+    "state": "Gujarat",
+    "bulletin": {
+      "from": "2026-02-14",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Gujarat",
+      "city": "Mehsana"
+    }
+  },
+  {
+    "city": "Milupara",
+    "state": "Chhattisgarh",
+    "bulletin": {
+      "from": "2023-03-14",
+      "to": "2026-12-18"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Chhattisgarh",
+      "city": "Milupara"
+    }
+  },
+  {
+    "city": "Mira-Bhayandar",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2024-03-01",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Mira-Bhayandar"
+    }
+  },
+  {
+    "city": "Modinagar",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2026-06-24",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Modinagar"
+    }
+  },
+  {
+    "city": "Moradabad",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2017-09-21",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Moradabad"
+    }
+  },
+  {
+    "city": "Motihari",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2021-07-18",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Motihari"
+    }
+  },
+  {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2015-08-20",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Mumbai"
+    }
+  },
+  {
+    "city": "Munger",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2021-11-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Munger"
+    }
+  },
+  {
+    "city": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2018-06-29",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Muzaffarnagar"
+    }
+  },
+  {
+    "city": "Muzaffarpur",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2015-09-29",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Muzaffarpur"
+    }
+  },
+  {
+    "city": "Mysuru",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2019-07-29",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Mysuru"
+    }
+  },
+  {
+    "city": "Nagaon",
+    "state": "Assam",
+    "bulletin": {
+      "from": "2023-02-08",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Assam",
+      "city": "Nagaon"
+    }
+  },
+  {
+    "city": "Nagapattinam",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2024-10-18",
+      "to": "2026-02-08"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Nagapattinam"
+    }
+  },
+  {
+    "city": "Nagaur",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-06-08",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Nagaur"
+    }
+  },
+  {
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2016-04-05",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Nagpur"
+    }
+  },
+  {
+    "city": "Naharlagun",
+    "state": "Arunachal Pradesh",
+    "bulletin": {
+      "from": "2021-03-27",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Arunachal Pradesh",
+      "city": "Naharlagun"
+    }
+  },
+  {
+    "city": "Nalbari",
+    "state": "Assam",
+    "bulletin": {
+      "from": "2022-11-24",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Assam",
+      "city": "Nalbari"
+    }
+  },
+  {
+    "city": "Namakkal",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2025-04-02",
+      "to": "2025-11-11"
+    },
+    "pollutants": [
+      "PM10",
+      "PM2.5",
+      "SO2",
+      "NO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Namakkal"
+    }
+  },
+  {
+    "city": "Nanded",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2023-06-18",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Nanded"
+    }
+  },
+  {
+    "city": "Nandesari",
+    "state": "Gujarat",
+    "bulletin": {
+      "from": "2020-02-26",
+      "to": "2026-12-18"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Gujarat",
+      "city": "Nandesari"
+    }
+  },
+  {
+    "city": "Narnaul",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2019-02-05",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Narnaul"
+    }
+  },
+  {
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2016-05-19",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Nashik"
+    }
+  },
+  {
+    "city": "Navi Mumbai",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2015-05-02",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Navi Mumbai"
+    }
+  },
+  {
+    "city": "Nayagarh",
+    "state": "Odisha",
+    "bulletin": {
+      "from": "2022-11-27",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Odisha",
+      "city": "Nayagarh"
+    }
+  },
+  {
+    "city": "Neemrana",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2026-11-28",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Neemrana"
+    }
+  },
+  {
+    "city": "Nellore",
+    "state": "Andhra Pradesh",
+    "bulletin": {
+      "from": "2026-03-19",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Andhra Pradesh",
+      "city": "Nellore"
+    }
+  },
+  {
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2017-05-04",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Noida"
+    }
+  },
+  {
+    "city": "Ongole",
+    "state": "Andhra Pradesh",
+    "bulletin": {
+      "from": "2026-10-27",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Andhra Pradesh",
+      "city": "Ongole"
+    }
+  },
+  {
+    "city": "Ooty",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2022-08-27",
+      "to": "2026-04-24"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Ooty"
+    }
+  },
+  {
+    "city": "Pali",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2017-10-24",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Pali"
+    }
+  },
+  {
+    "city": "Palkalaiperur",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2023-03-17",
+      "to": "2025-12-05"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Palkalaiperur"
+    }
+  },
+  {
+    "city": "Palwal",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2019-01-09",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Palwal"
+    }
+  },
+  {
+    "city": "Pampore",
+    "state": "Jammu & Kashmir",
+    "bulletin": {
+      "from": "2025-12-22",
+      "to": "2026-12-18"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Jammu and Kashmir",
+      "city": "Pampore"
+    }
+  },
+  {
+    "city": "Panchgaon",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2025-04-02",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Panchgaon"
+    }
+  },
+  {
+    "city": "Panchkula",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2015-12-15",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Panchkula"
+    }
+  },
+  {
+    "city": "Panipat",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2019-01-10",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Panipat"
+    }
+  },
+  {
+    "city": "Paradeep",
+    "state": "Odisha",
+    "bulletin": {
+      "from": "2026-09-09",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Odisha",
+      "city": "Paradeep"
+    }
+  },
+  {
+    "city": "Parbhani",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2023-06-20",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Parbhani"
+    }
+  },
+  {
+    "city": "Pathardih",
+    "state": "Jharkhand",
+    "bulletin": {
+      "from": "2024-03-01",
+      "to": "2024-08-23"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Jharkhand",
+      "city": "Pathardih"
+    }
+  },
+  {
+    "city": "Patiala",
+    "state": "Punjab",
+    "bulletin": {
+      "from": "2018-02-08",
+      "to": "2026-12-18"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Punjab",
+      "city": "Patiala"
+    }
+  },
+  {
+    "city": "Patna",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2015-09-18",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Patna"
+    }
+  },
+  {
+    "city": "Perundurai",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2025-06-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Perundurai"
+    }
+  },
+  {
+    "city": "Pimpri-Chinchwad",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2023-05-16",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Pimpri-Chinchwad"
+    }
+  },
+  {
+    "city": "Pithampur",
+    "state": "Madhya Pradesh",
+    "bulletin": {
+      "from": "2017-11-25",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Madhya Pradesh",
+      "city": "Pithampur"
+    }
+  },
+  {
+    "city": "Pratapgarh",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Pratapgarh"
+    }
+  },
+  {
+    "city": "Prayagraj",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2021-06-03",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Prayagraj"
+    }
+  },
+  {
+    "city": "Puducherry",
+    "state": "Puducherry",
+    "bulletin": {
+      "from": "2021-01-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Puducherry",
+      "city": "Puducherry"
+    }
+  },
+  {
+    "city": "Pudukottai",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2024-10-09",
+      "to": "2026-02-10"
+    },
+    "pollutants": [
+      "NO2",
+      "SO2",
+      "PM2.5",
+      "PM10",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Pudukottai"
+    }
+  },
+  {
+    "city": "Pune",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2015-08-20",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Pune"
+    }
+  },
+  {
+    "city": "Purnia",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2021-11-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Purnia"
+    }
+  },
+  {
+    "city": "Raebareli",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2026-02-26",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Raebareli"
+    }
+  },
+  {
+    "city": "Raichur",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2020-12-17",
+      "to": "2026-11-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Raichur"
+    }
+  },
+  {
+    "city": "Raipur",
+    "state": "Chhattisgarh",
+    "bulletin": {
+      "from": "2022-10-26",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Chhattisgarh",
+      "city": "Raipur"
+    }
+  },
+  {
+    "city": "Rairangpur",
+    "state": "Odisha",
+    "bulletin": {
+      "from": "2022-11-27",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Odisha",
+      "city": "Rairangpur"
+    }
+  },
+  {
+    "city": "Rajamahendravaram",
+    "state": "Andhra Pradesh",
+    "bulletin": {
+      "from": "2017-09-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Andhra Pradesh",
+      "city": "Rajamahendravaram"
+    }
+  },
+  {
+    "city": "Rajgir",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2021-11-24",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Rajgir"
+    }
+  },
+  {
+    "city": "Rajkot",
+    "state": "Gujarat",
+    "bulletin": {
+      "from": "2026-01-31",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Gujarat",
+      "city": "Rajkot"
+    }
+  },
+  {
+    "city": "Rajsamand",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-03-14",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Rajsamand"
+    }
+  },
+  {
+    "city": "Ramanagara",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2019-09-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Ramanagara"
+    }
+  },
+  {
+    "city": "Ramanathapuram",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2022-08-09",
+      "to": "2026-11-20"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Ramanathapuram"
+    }
+  },
+  {
+    "city": "Ramgarh",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2026-11-18",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Ramgarh"
+    }
+  },
+  {
+    "city": "Ranipet",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2024-10-18",
+      "to": "2025-10-31"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Ranipet"
+    }
+  },
+  {
+    "city": "Ratlam",
+    "state": "Madhya Pradesh",
+    "bulletin": {
+      "from": "2019-01-03",
+      "to": "2026-12-13"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Madhya Pradesh",
+      "city": "Ratlam"
+    }
+  },
+  {
+    "city": "Rishikesh",
+    "state": "Uttarakhand",
+    "bulletin": {
+      "from": "2023-02-10",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttarakhand",
+      "city": "Rishikesh"
+    }
+  },
+  {
+    "city": "Rohtak",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2016-01-16",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Rohtak"
+    }
+  },
+  {
+    "city": "Rourkela",
+    "state": "Odisha",
+    "bulletin": {
+      "from": "2022-11-27",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Odisha",
+      "city": "Rourkela"
+    }
+  },
+  {
+    "city": "Rupnagar",
+    "state": "Punjab",
+    "bulletin": {
+      "from": "2018-05-03",
+      "to": "2026-12-17"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Punjab",
+      "city": "Rupnagar"
+    }
+  },
+  {
+    "city": "Sagar",
+    "state": "Madhya Pradesh",
+    "bulletin": {
+      "from": "2020-02-05",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Madhya Pradesh",
+      "city": "Sagar"
+    }
+  },
+  {
+    "city": "Saharsa",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2021-11-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Saharsa"
+    }
+  },
+  {
+    "city": "Salem",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2022-09-03",
+      "to": "2026-01-08"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Salem"
+    }
+  },
+  {
+    "city": "Samastipur",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2022-03-24",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Samastipur"
+    }
+  },
+  {
+    "city": "Sangli",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2023-06-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Sangli"
+    }
+  },
+  {
+    "city": "Sasaram",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2021-11-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Sasaram"
+    }
+  },
+  {
+    "city": "Satara",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2026-06-24",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Satara"
+    }
+  },
+  {
+    "city": "Satna",
+    "state": "Madhya Pradesh",
+    "bulletin": {
+      "from": "2018-02-04",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Madhya Pradesh",
+      "city": "Satna"
+    }
+  },
+  {
+    "city": "Sawai Madhopur",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Sawai Madhopur"
+    }
+  },
+  {
+    "city": "Shamli",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2026-07-22",
+      "to": "2026-12-12"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Shamli"
+    }
+  },
+  {
+    "city": "Sheohar",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2026-12-08",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Sheohar"
+    }
+  },
+  {
+    "city": "Shillong",
+    "state": "Meghalaya",
+    "bulletin": {
+      "from": "2019-09-17",
+      "to": "2026-12-07"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Meghalaya",
+      "city": "Shillong"
+    }
+  },
+  {
+    "city": "Shivamogga",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2020-11-10",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Shivamogga"
+    }
+  },
+  {
+    "city": "Sikar",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Sikar"
+    }
+  },
+  {
+    "city": "Silchar",
+    "state": "Assam",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Assam",
+      "city": "Silchar"
+    }
+  },
+  {
+    "city": "Siliguri",
+    "state": "West Bengal",
+    "bulletin": {
+      "from": "2018-02-08",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "West Bengal",
+      "city": "Siliguri"
+    }
+  },
+  {
+    "city": "Singrauli",
+    "state": "Madhya Pradesh",
+    "bulletin": {
+      "from": "2017-12-08",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Madhya Pradesh",
+      "city": "Singrauli"
+    }
+  },
+  {
+    "city": "Sirohi",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Sirohi"
+    }
+  },
+  {
+    "city": "Sirsa",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2019-01-28",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Sirsa"
+    }
+  },
+  {
+    "city": "Sitamarhi",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2026-10-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Sitamarhi"
+    }
+  },
+  {
+    "city": "Sivasagar",
+    "state": "Assam",
+    "bulletin": {
+      "from": "2022-09-30",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Assam",
+      "city": "Sivasagar"
+    }
+  },
+  {
+    "city": "Siwan",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2021-11-23",
+      "to": "2026-12-15"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Siwan"
+    }
+  },
+  {
+    "city": "Solapur",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2016-01-12",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Solapur"
+    }
+  },
+  {
+    "city": "Sonepat",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2019-01-09",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Sonipat"
+    }
+  },
+  {
+    "city": "Sri Ganganagar",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Sri Ganganagar"
+    }
+  },
+  {
+    "city": "Sri Vijaya Puram",
+    "state": "Andaman & Nicobar",
+    "bulletin": {
+      "from": "2025-02-20",
+      "to": "2026-02-26"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Andaman and Nicobar",
+      "city": "Sri Vijaya Puram"
+    }
+  },
+  {
+    "city": "Srikakulam",
+    "state": "Andhra Pradesh",
+    "bulletin": {
+      "from": "2026-07-25",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Andhra Pradesh",
+      "city": "Srikakulam"
+    }
+  },
+  {
+    "city": "Srinagar",
+    "state": "Jammu & Kashmir",
+    "bulletin": {
+      "from": "2021-02-10",
+      "to": "2026-12-18"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Jammu and Kashmir",
+      "city": "Srinagar"
+    }
+  },
+  {
+    "city": "Suakati",
+    "state": "Odisha",
+    "bulletin": {
+      "from": "2022-11-27",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Odisha",
+      "city": "Suakati"
+    }
+  },
+  {
+    "city": "Supaul",
+    "state": "Bihar",
+    "bulletin": {
+      "from": "2026-12-18",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Bihar",
+      "city": "Supaul"
+    }
+  },
+  {
+    "city": "Surat",
+    "state": "Gujarat",
+    "bulletin": {
+      "from": "2022-11-04",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Gujarat",
+      "city": "Surat"
+    }
+  },
+  {
+    "city": "Talcher",
+    "state": "Odisha",
+    "bulletin": {
+      "from": "2018-02-08",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Odisha",
+      "city": "Talcher"
+    }
+  },
+  {
+    "city": "Tensa",
+    "state": "Odisha",
+    "bulletin": {
+      "from": "2022-11-27",
+      "to": "2026-12-17"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Odisha",
+      "city": "Tensa"
+    }
+  },
+  {
+    "city": "Thane",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2016-09-01",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Thane"
+    }
+  },
+  {
+    "city": "Thanjavur",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2024-10-09",
+      "to": "2026-02-10"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Thanjavur"
+    }
+  },
+  {
+    "city": "Thiruvananthapuram",
+    "state": "Kerala",
+    "bulletin": {
+      "from": "2017-07-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Kerala",
+      "city": "Thiruvananthapuram"
+    }
+  },
+  {
+    "city": "Thoothukudi",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2020-11-09",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Thoothukudi"
+    }
+  },
+  {
+    "city": "Thrissur",
+    "state": "Kerala",
+    "bulletin": {
+      "from": "2020-10-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Kerala",
+      "city": "Thrissur"
+    }
+  },
+  {
+    "city": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2023-12-21",
+      "to": "2025-11-29"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Tiruchirappalli"
+    }
+  },
+  {
+    "city": "Tirumala",
+    "state": "Andhra Pradesh",
+    "bulletin": {
+      "from": "2025-01-21",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Andhra Pradesh",
+      "city": "Tirumala"
+    }
+  },
+  {
+    "city": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2024-08-12",
+      "to": "2025-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Tirunelveli"
+    }
+  },
+  {
+    "city": "Tirupati",
+    "state": "Andhra Pradesh",
+    "bulletin": {
+      "from": "2016-07-12",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Andhra Pradesh",
+      "city": "Tirupati"
+    }
+  },
+  {
+    "city": "Tiruppur",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2022-08-27",
+      "to": "2022-10-29"
+    },
+    "pollutants": [],
+    "hourly": null
+  },
+  {
+    "city": "Tirupur",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2022-11-01",
+      "to": "2026-04-14"
+    },
+    "pollutants": [
+      "PM2.5",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3",
+      "PM10"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Tirupur"
+    }
+  },
+  {
+    "city": "Tonk",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Tonk"
+    }
+  },
+  {
+    "city": "Tumakuru",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2023-04-02",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Tumakuru"
+    }
+  },
+  {
+    "city": "Tumidih",
+    "state": "Chhattisgarh",
+    "bulletin": {
+      "from": "2023-03-13",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Chhattisgarh",
+      "city": "Tumidih"
+    }
+  },
+  {
+    "city": "Udaipur",
+    "state": "Rajasthan",
+    "bulletin": {
+      "from": "2017-11-04",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Rajasthan",
+      "city": "Udaipur"
+    }
+  },
+  {
+    "city": "Udupi",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2021-02-11",
+      "to": "2026-12-15"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Udupi"
+    }
+  },
+  {
+    "city": "Ujjain",
+    "state": "Madhya Pradesh",
+    "bulletin": {
+      "from": "2017-11-25",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Madhya Pradesh",
+      "city": "Ujjain"
+    }
+  },
+  {
+    "city": "Ulhasnagar",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2023-07-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Ulhasnagar"
+    }
+  },
+  {
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "bulletin": {
+      "from": "2026-01-31",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Gujarat",
+      "city": "Vadodara"
+    }
+  },
+  {
+    "city": "Vapi",
+    "state": "Gujarat",
+    "bulletin": {
+      "from": "2019-02-14",
+      "to": "2026-12-18"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "O3",
+      "CO"
+    ],
+    "hourly": {
+      "state": "Gujarat",
+      "city": "Vapi"
+    }
+  },
+  {
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2015-05-01",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Varanasi"
+    }
+  },
+  {
+    "city": "Vasai",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2026-11-06",
+      "to": "2026-12-03"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Vasai"
+    }
+  },
+  {
+    "city": "Vasai-Virar",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2026-12-04",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Vasai-Virar"
+    }
+  },
+  {
+    "city": "Vatva",
+    "state": "Gujarat",
+    "bulletin": {
+      "from": "2019-02-06",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Gujarat",
+      "city": "Vatva"
+    }
+  },
+  {
+    "city": "Vellore",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2022-08-28",
+      "to": "2025-12-09"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Vellore"
+    }
+  },
+  {
+    "city": "Vijayapura",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2020-01-21",
+      "to": "2026-11-13"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Vijayapura"
+    }
+  },
+  {
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "bulletin": {
+      "from": "2017-05-03",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Andhra Pradesh",
+      "city": "Vijayawada"
+    }
+  },
+  {
+    "city": "Virar",
+    "state": "Maharashtra",
+    "bulletin": {
+      "from": "2024-03-01",
+      "to": "2026-12-03"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Maharashtra",
+      "city": "Virar"
+    }
+  },
+  {
+    "city": "Virudhunagar",
+    "state": "Tamil Nadu",
+    "bulletin": {
+      "from": "2024-03-02",
+      "to": "2026-05-23"
+    },
+    "pollutants": [
+      "CO",
+      "NO2",
+      "O3",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "hourly": {
+      "state": "Tamil Nadu",
+      "city": "Virudhunagar"
+    }
+  },
+  {
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "bulletin": {
+      "from": "2016-07-12",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Andhra Pradesh",
+      "city": "Visakhapatnam"
+    }
+  },
+  {
+    "city": "Vrindavan",
+    "state": "Uttar Pradesh",
+    "bulletin": {
+      "from": "2021-08-03",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Uttar Pradesh",
+      "city": "Vrindavan"
+    }
+  },
+  {
+    "city": "Yadgir",
+    "state": "Karnataka",
+    "bulletin": {
+      "from": "2019-09-23",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Karnataka",
+      "city": "Yadgir"
+    }
+  },
+  {
+    "city": "Yamunanagar",
+    "state": "Haryana",
+    "bulletin": {
+      "from": "2019-01-07",
+      "to": "2026-12-19"
+    },
+    "pollutants": [
+      "PM2.5",
+      "PM10",
+      "NO2",
+      "SO2",
+      "CO",
+      "O3"
+    ],
+    "hourly": {
+      "state": "Haryana",
+      "city": "Yamuna Nagar"
+    }
+  }
+]
